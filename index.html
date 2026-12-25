@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Fitness by Harsh Tomar, gym in Pilibhit</title>
+<meta name="description" content="Get strong in Pilibhit. Strength floor, cardio, steam bath and personal training at S Tower, Pilibhit City Center. Memberships from ₹1,500 a month.">
+<link rel="canonical" href="https://arshanalikhan.github.io/gym-idea-version-2/">
+<!-- the card people see when this link is shared. If the site moves to the gym's own address, change the addresses here and in the gym-data block below -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alpha Fitness by Harsh Tomar">
+<meta property="og:title" content="Alpha Fitness, gym in Pilibhit">
+<meta property="og:description" content="Strength floor, cardio, steam bath and personal training at S Tower, Pilibhit City Center. Memberships from ₹1,500 a month.">
+<meta property="og:url" content="https://arshanalikhan.github.io/gym-idea-version-2/">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://arshanalikhan.github.io/gym-idea-version-2/assets/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A black weight plate with a gold lion on a gold wall, next to the words Get strong in Pilibhit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d9b24a">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..600&display=swap" rel="stylesheet">
+<!--
+ Where the gym's details come from, checked 22 December 2026
+ Prices, timings and plan extras: @alpha_fitness_pbt on Instagram, 29 May 2026
+ New Year offer: the same account, 18 December 2026
+ Address, phone, Sunday closing, rating and reviews: the gym's Google Maps listing
+ Photos: the gym's own Facebook page and Instagram posts
+ Streets on the map: OpenStreetMap contributors
+ To change prices, timings or the offer, edit "gym facts" at the top of the script
+-->
+<style>
+:root{
+ color-scheme:dark;
+ --night:#0b0a08;--mat:#13110e;--raised:#1f1c17;--raised2:#2a261f;
+ --text:#f2ecdf;--text2:#b8af9d;--text3:#928a78;--hair:rgba(242,236,223,.1);
+ /* one gold, used like paint: black letters on a gold wall, gold letters on black */
+ --gold:#d9b24a;--gold2:#e6c264;
+ --ink:#14110a;--ink2:#46370f;--inkhair:rgba(20,17,10,.22);
+ --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--text);font:400 17px/26px "Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-weight:600;font-stretch:75%;text-wrap:balance}
+h1{font-size:clamp(80px,13.2vw,208px);line-height:.84;letter-spacing:-.02em}
+h2{font-size:clamp(56px,7.8vw,112px);line-height:.88;letter-spacing:-.015em;color:var(--gold)}
+h3{font-size:32px;line-height:36px}
+p,dd,li{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h3:focus-visible{outline:none}
+.wrap{width:min(1200px,100% - 64px);margin-inline:auto}
+section{padding-block:128px}
+.lead{margin-top:20px;max-width:36rem;font-size:20px;line-height:30px;color:var(--text2)}
+.head{margin-bottom:56px}
+.note{font-size:15px;line-height:22px;color:var(--text3)}
+.link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.link:hover{text-decoration-thickness:2px}
+.skip{position:absolute;left:16px;top:-64px;z-index:60;padding:12px 16px;border-radius:8px;background:var(--ink);color:var(--text)}
+.skip:focus{top:16px}
+
+/* sections painted like the wall */
+.wall{background:var(--gold);color:var(--ink)}
+.wall h2,.wall .lead{color:var(--ink)}
+.wall :focus-visible{outline-color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:0;border-radius:8px;background:var(--raised);box-shadow:inset 0 0 0 1px var(--hair);color:var(--text);font-weight:500;cursor:pointer;transition:background-color .16s var(--ease),color .16s var(--ease),transform .12s var(--ease)}
+.btn:hover{background:var(--raised2)}
+.btn:active{transform:scale(.98)}
+.btn.gold{background:var(--gold);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.24)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.black{background:var(--ink);color:var(--text);box-shadow:none}
+.btn.black:hover{background:#2b2416}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(20,17,10,.5)}
+.btn.line:hover{background:rgba(20,17,10,.08)}
+.btn.small{min-height:40px;padding:0 16px;font-size:16px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* WhatsApp opens with a short first line already written */
+.chat svg{width:20px;height:20px}
+nav .btn.chat{width:40px;padding:0;margin-right:-20px;color:var(--gold)}
+.where dd .link+.link{margin-left:20px}
+
+/* the streets around the gym, from OpenStreetMap. The whole map opens Google Maps */
+.map{margin-top:clamp(56px,7vw,96px)}
+.map a[aria-label]{position:relative;display:block;overflow:hidden;border-radius:16px}
+.map svg{width:100%;height:clamp(300px,36vw,460px)}
+.map .btn{position:absolute;right:16px;bottom:16px}
+.map .link{white-space:nowrap}
+.map a:hover .btn{background:#2b2416}
+@media(prefers-reduced-motion:no-preference){
+ .map .ping{transform-box:fill-box;transform-origin:center;animation:ping 3.5s ease-out infinite}
+ @keyframes ping{70%,to{transform:scale(2);opacity:0}}
+}
+
+/* the plate: a disc with a hole marks whatever is picked */
+.disc{flex:none;width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 2px #5d5646}
+.on>.disc,.disc.on{background:radial-gradient(circle,var(--hole,var(--mat)) 0 4px,var(--face,var(--gold)) 4.5px);box-shadow:none}
+
+/* a loaded disc means open, an empty ring means closed */
+.now{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:500}
+.now span{display:flex;align-items:center;gap:10px}
+.hero .now{--face:var(--ink);--hole:var(--gold);margin-top:32px}
+.hero .disc{box-shadow:inset 0 0 0 2px var(--ink)}
+
+/* header: black paint on the wall, gold on black after it */
+header{position:fixed;inset:0 0 auto;z-index:50;color:var(--ink);border-bottom:1px solid transparent;transition:background-color .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease)}
+header.solid,header.open{background:var(--night);color:var(--text);border-color:var(--hair)}
+nav{display:flex;align-items:center;gap:32px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;font-weight:600;font-size:22px;line-height:1;font-stretch:87%}
+.brand img{width:auto;height:44px}
+.links{display:flex;gap:28px;font-size:16px;font-weight:500}
+.links a{padding:8px 0;transition:color .16s var(--ease)}
+header.solid .links a{color:var(--text2)}
+header.solid .links a:hover{color:var(--text)}
+header.solid .links a[aria-current]{color:var(--gold)}
+header:not(.solid):not(.open) :focus-visible{outline-color:var(--ink)}
+header:not(.solid):not(.open) .btn{background:var(--ink);box-shadow:none}
+#menu{display:none;padding:0;width:44px;min-height:44px}
+#menu svg{width:20px;height:20px}
+
+/* hero: a plate hanging on a gold wall */
+.hero{position:relative;display:grid;align-items:center;min-height:clamp(640px,100svh,960px);padding-block:104px 72px;overflow:hidden;background:var(--gold);color:var(--ink)}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;opacity:0;transition:opacity .3s var(--ease)}
+.ready #gl{opacity:1}
+.still{background:var(--gold) url(assets/hero-plate.webp) center/cover no-repeat}
+.still #gl,.still .hint{display:none}
+.hero-in{position:relative;pointer-events:none}
+.hero-in>*{max-width:600px;pointer-events:auto}
+.hero h1{margin-left:-.03em}
+.hero .lead{margin-top:28px;max-width:27rem;font-size:22px;line-height:32px;color:var(--ink)}
+.hero :focus-visible{outline-color:var(--ink)}
+.hint{position:absolute;right:max(32px,(100% - 1200px)/2);bottom:28px;font-size:15px;line-height:22px;color:var(--ink);pointer-events:none;transition:opacity .3s var(--ease)}
+@media(prefers-reduced-motion:no-preference){
+ .hero-in>*{animation:rise .5s var(--ease) both}
+ .hero-in>:nth-child(2){animation-delay:.06s}.hero-in>:nth-child(3){animation-delay:.12s}
+ @keyframes rise{from{opacity:0;transform:translateY(12px)}}
+}
+
+/* programs: the whole row gets painted when you point at it */
+.bill{margin-inline:-24px;border-top:1px solid var(--hair)}
+.bill a{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr) auto;gap:32px;align-items:center;padding:24px;border-bottom:1px solid var(--hair);transition:background-color .16s var(--ease),color .16s var(--ease)}
+.bill h3{font-size:clamp(48px,5.8vw,80px);line-height:1;letter-spacing:-.01em}
+.bill p{color:var(--text2);transition:color .16s var(--ease)}
+.bill span{display:flex;align-items:center;gap:8px;font-weight:500}
+.bill svg{width:18px;height:18px}
+.bill a:hover,.bill a:focus-visible,.bill a:active{background:var(--gold);color:var(--ink)}
+.bill a:hover p,.bill a:focus-visible p,.bill a:active p{color:var(--ink)}
+
+/* the gym's own photos */
+figure img{width:100%;height:auto;border-radius:12px;background:var(--mat)}
+figcaption{margin-top:12px;font-size:15px;line-height:22px;color:var(--text2);text-wrap:pretty}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:80px}
+
+/* floor plan */
+.room{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;align-items:center}
+.plan{position:relative}
+.plan svg{width:100%;height:auto}
+.steel{fill:#4a453a}
+.lift{fill:#2c2820;stroke:#5d5646;stroke-width:2;transition:fill .18s var(--ease),stroke .18s var(--ease)}
+.sta{cursor:pointer}
+.pad{fill:#1a1712;transition:fill .18s var(--ease)}
+.vapour{fill:none;stroke:#5d5646;stroke-width:5;stroke-linecap:round;transition:stroke .18s var(--ease)}
+.sta.on .lift{fill:var(--gold);stroke:#8d7027}
+.sta.on .pad{fill:#2a2415}
+.sta.on .vapour{stroke:var(--gold)}
+.plan .note{position:absolute;top:100%;margin-top:12px}
+.mk{position:absolute;display:grid;place-items:center;width:44px;height:44px;margin:-22px;padding:0;border:0;background:none;cursor:pointer}
+.mk b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--raised2);box-shadow:0 0 0 4px var(--night);font-weight:600;font-size:18px;line-height:1;padding-top:3px;transition:background-color .16s var(--ease),color .16s var(--ease)}
+.mk.on b{background:var(--gold);color:var(--ink)}
+.key{border-top:1px solid var(--hair)}
+.key li{border-bottom:1px solid var(--hair)}
+.key button{display:flex;align-items:center;gap:16px;width:100%;min-height:72px;padding:12px 0;border:0;background:none;text-align:left;font-weight:600;font-stretch:75%;font-size:32px;line-height:36px;cursor:pointer;transition:color .16s var(--ease)}
+.key button:hover,.key .on button{color:var(--gold)}
+.key button i{width:16px;font-style:normal;font-size:20px;color:var(--text3)}
+.key .on button i{color:var(--gold)}
+.key div{display:none;padding:0 0 24px 32px;color:var(--text2)}
+.key .on div{display:block}
+.key div p+p{margin-top:8px;color:var(--text)}
+.key img{width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 16px -32px;border-radius:8px;background:var(--raised)}
+
+/* trainer */
+.who{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:start}
+.who .lead{margin-top:16px}
+.say{margin-top:40px;font-weight:500;font-size:28px;line-height:36px}
+.say+p{margin-top:12px}
+.facts{margin-top:48px;border-top:1px solid var(--inkhair)}
+.facts div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--inkhair)}
+.facts dt{font-weight:500}
+/* photos printed on the wall: black ink, the gold shows through where they are light */
+.print img{filter:grayscale(1) contrast(1.12) brightness(1.06);mix-blend-mode:multiply;background:none}
+.print figcaption{color:var(--ink2)}
+.crew{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;margin-top:96px}
+.crew h3{font-size:56px;line-height:52px;letter-spacing:-.01em}
+.crew p{margin-top:16px}
+
+/* reviews: one line painted big, tally marks like sets on a gym wall, then the results */
+#reviews h2{text-indent:-.34em}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:20px;padding:32px 0;border-block:1px solid var(--hair)}
+.tally svg{height:72px;width:auto}
+.tally path{fill:none;stroke:var(--gold);stroke-width:8;stroke-linecap:round}
+.tally b{display:block;margin-top:20px;font-weight:600;font-stretch:75%;font-size:32px;line-height:36px}
+.tally span{color:var(--text2)}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:80px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;overflow:hidden;border-radius:12px}
+.pair div{position:relative}
+.pair img{aspect-ratio:305/646;object-fit:cover;border-radius:0}
+.tag{position:absolute;left:0;bottom:0;padding:12px 24px 8px 16px;border-radius:0 12px 0 0;background:var(--night);font-weight:600;font-stretch:75%;font-size:48px;line-height:48px;letter-spacing:-.01em}
+.tag small{display:block;font-weight:400;font-stretch:100%;font-size:16px;line-height:20px;letter-spacing:0}
+.pair div+div .tag{background:var(--gold);color:var(--ink)}
+.result figcaption{margin-top:20px;font-size:17px;line-height:26px}
+.result h3{margin-bottom:4px;font-size:40px;line-height:44px;color:var(--text)}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:64px 0 24px}
+.voices li{padding-top:16px;border-top:1px solid var(--hair);font-size:20px;line-height:30px}
+.voices b{display:block;margin-bottom:4px;font-weight:400;font-size:17px;line-height:26px;color:var(--text2)}
+
+/* tools */
+.desk{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px}
+.tabs{display:grid;gap:8px;align-content:start}
+.tabs button{padding:16px 20px;border:0;border-radius:12px;background:var(--mat);box-shadow:inset 0 0 0 1px var(--hair);text-align:left;cursor:pointer;transition:background-color .16s var(--ease),color .16s var(--ease)}
+.tabs b{display:block;font-weight:600;font-stretch:75%;font-size:32px;line-height:36px}
+.tabs small{display:block;margin-top:4px;font-size:16px;line-height:24px;color:var(--text2);transition:color .16s var(--ease)}
+.tabs button:hover{background:var(--raised)}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--ink)}
+.tabs button[aria-selected=true] small{color:var(--ink)}
+.tool{display:grid;align-content:center;min-height:440px;padding:40px;border-radius:16px;background:var(--mat);box-shadow:inset 0 0 0 1px var(--hair)}
+.tool h3{font-size:48px;line-height:48px;letter-spacing:-.01em}
+.dots{display:flex;align-items:center;gap:8px;margin-bottom:20px;color:var(--text2)}
+.dots span{margin-left:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:32px}
+.opts button{min-height:64px;padding:12px 20px;border:0;border-radius:8px;background:var(--raised);box-shadow:inset 0 0 0 1px var(--hair);font-size:18px;text-align:left;cursor:pointer;transition:background-color .16s var(--ease),color .16s var(--ease)}
+.opts button:hover{background:var(--gold);color:var(--ink)}
+#qres h3{font-size:clamp(64px,8vw,112px);line-height:.9;color:var(--gold)}
+#qres .step{margin-bottom:12px;color:var(--text2)}
+#qres .price{margin-top:20px;font-weight:500;font-size:20px;line-height:28px}
+#qres .what{margin-top:8px;color:var(--text2);max-width:36rem;font-size:18px;line-height:28px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.fields{display:grid;gap:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+/* side by side only when both fields have room for their longest choice */
+form .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px 16px}
+label{display:grid;gap:8px;font-size:16px;line-height:22px;color:var(--text2)}
+input,select,textarea{width:100%;height:48px;padding:12px 16px;border:0;border-radius:8px;background:var(--night);box-shadow:inset 0 0 0 1px rgba(242,236,223,.16);color:var(--text);font-size:17px;line-height:24px;transition:box-shadow .16s var(--ease)}
+:root{--down:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b8af9d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+select{appearance:none;padding-right:40px;background:var(--night) var(--down) no-repeat right 16px center}
+/* iPhones draw date fields their own way, too wide and without a box. This gives them the look of the other fields */
+input[type=date]{-webkit-appearance:none;appearance:none}
+input::-webkit-date-and-time-value{margin:0;text-align:left}
+@supports (-webkit-touch-callout:none){
+ input[type=date]{padding-right:40px;background:var(--night) var(--down) no-repeat right 16px center}
+}
+textarea{height:auto;min-height:88px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--gold)}
+.slide span{display:flex;justify-content:space-between;align-items:baseline}
+.slide output{font-weight:600;font-stretch:75%;font-size:32px;line-height:36px;color:var(--text)}
+input[type=range]{appearance:none;height:44px;margin:0;padding:0;background:linear-gradient(var(--gold),var(--gold)) 0 50%/var(--v,50%) 4px no-repeat,linear-gradient(var(--raised2),var(--raised2)) 0 50%/100% 4px no-repeat;box-shadow:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:32px;height:32px;border:0;border-radius:50%;background:radial-gradient(circle,var(--mat) 0 5px,var(--gold) 5.5px)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:radial-gradient(circle,var(--mat) 0 5px,var(--gold) 5.5px)}
+input[type=range]:focus-visible{box-shadow:none;outline:2px solid var(--gold);outline-offset:2px}
+.dial svg{width:100%;height:auto}
+.dial text{font-size:15px;fill:var(--text2)}
+#needle{transform-origin:200px 200px;transition:transform .3s var(--ease)}
+.dial p{margin-top:8px;text-align:center;color:var(--text2)}
+.figure{display:block;font-weight:600;font-stretch:75%;font-size:72px;line-height:64px;color:var(--text)}
+.bars{display:grid;gap:24px}
+.bars p{display:flex;justify-content:space-between;align-items:baseline;gap:16px;color:var(--text2)}
+.bars b{font-weight:600;font-stretch:75%;font-size:36px;line-height:40px;color:var(--text)}
+.bars .main b{font-size:56px;line-height:56px;color:var(--gold)}
+.bars i{display:block;height:8px;margin-top:8px;border-radius:4px;background:#5d5646;transition:width .3s var(--ease)}
+.bars .main i{background:var(--gold)}
+.tool>.note{margin-top:32px}
+
+/* price list: a painted rate board */
+.board{border-top:1px solid var(--hair)}
+.cols,.tier{display:grid;grid-template-columns:minmax(0,7fr) repeat(4,minmax(0,4fr));border-bottom:1px solid var(--hair)}
+.cols{padding:16px 0;font-weight:500}
+.cols span{padding-left:20px}
+.offer b{display:block;font-weight:500;color:var(--gold)}
+.cols em{display:block;font-style:normal;font-weight:400;color:var(--gold)}
+.tier .what{align-self:center;padding:24px 20px 24px 0}
+.tier h3{font-size:clamp(44px,4.8vw,64px);line-height:1;letter-spacing:-.01em}
+.tier p{margin-top:4px;color:var(--text2)}
+.cell{padding:12px 20px;border:0;background:none;text-align:left;font-weight:600;font-stretch:75%;font-size:clamp(30px,3.2vw,44px);line-height:1.1;cursor:pointer;transition:background-color .16s var(--ease),color .16s var(--ease)}
+.cell small{display:none;font-weight:400;font-stretch:100%;font-size:16px;line-height:24px}
+.cell:hover{background:var(--mat)}
+.cell[aria-checked=true]{background:var(--gold);color:var(--ink)}
+.cell:focus-visible{outline-offset:-6px}
+.cell[aria-checked=true]:focus-visible{outline-color:var(--ink)}
+.cell.wide{grid-column:span 2}
+.cell.wide small{display:block}
+/* the plan the gym recommends: between two gold lines, its label hanging from the upper one */
+.tier.rec{position:relative;border-color:var(--gold);box-shadow:0 -1px var(--gold)}
+.tier.rec .what{padding-top:52px}
+.tier .rec-tag{position:absolute;top:0;left:0;margin:0;padding:4px 12px;border-radius:0 0 8px 8px;background:var(--gold);color:var(--ink);font-size:16px;line-height:24px;font-weight:500}
+.under{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:32px}
+.total b{display:block;font-weight:600;font-stretch:75%;font-size:36px;line-height:40px}
+.total span{color:var(--text2)}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:64px}
+.extras li{padding-top:16px;border-top:1px solid var(--hair);color:var(--text2)}
+
+/* visit: the golden ticket */
+.vis{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px;align-items:start}
+.where{border-top:1px solid var(--hair)}
+.where div{padding:18px 0;border-bottom:1px solid var(--hair)}
+.where dt{color:var(--text2)}
+.where .now{margin-top:10px}
+.where .note{margin-top:4px}
+.pass{position:relative}
+/* the real building stands on the ticket, windows and sign glowing. The second picture is only the light around it, it breathes slowly */
+.tower{position:absolute;right:152px;bottom:100%;width:min(420px,30vw)}
+.tower img{width:100%;height:auto}
+.tower .glow{position:absolute;left:-22%;bottom:0;width:144%;max-width:none;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ .tower .glow{animation:glow 4s ease-in-out infinite alternate}
+ @keyframes glow{from{opacity:.62}}
+}
+.ticket{--cut:120px;display:grid;grid-template-columns:minmax(0,1fr) var(--cut);border-radius:16px;
+ -webkit-mask:radial-gradient(circle 14px at calc(100% - var(--cut)) 0,transparent 13px,#000 14px),radial-gradient(circle 14px at calc(100% - var(--cut)) 100%,transparent 13px,#000 14px);-webkit-mask-composite:source-in;
+ mask:radial-gradient(circle 14px at calc(100% - var(--cut)) 0,transparent 13px,#000 14px),radial-gradient(circle 14px at calc(100% - var(--cut)) 100%,transparent 13px,#000 14px);mask-composite:intersect}
+form{display:grid;gap:20px;padding:40px;color-scheme:light}
+form h3{font-size:56px;line-height:52px;letter-spacing:-.01em}
+.ticket label{color:var(--ink)}
+.ticket input,.ticket select,.ticket textarea{background-color:transparent;box-shadow:inset 0 0 0 1px rgba(20,17,10,.55);color:var(--ink)}
+.ticket{--down:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2314110a' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+.ticket option{background:var(--gold);color:var(--ink)}
+.ticket input:focus-visible,.ticket select:focus-visible,.ticket textarea:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}
+.ticket .note{color:var(--ink2)}
+#msg{margin-bottom:16px;padding:16px;border-radius:8px;background:rgba(20,17,10,.1)}
+.stub{display:flex;align-items:center;justify-content:space-between;padding:32px 0;flex-direction:column;border-left:2px dashed rgba(20,17,10,.5)}
+.stub b{writing-mode:vertical-rl;font-weight:600;font-stretch:75%;font-size:72px;line-height:72px;letter-spacing:-.01em}
+.stub img{width:72px;height:auto}
+
+/* close */
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) 304px;gap:64px;align-items:center}
+.close h2{font-size:clamp(72px,11vw,168px);line-height:.84;letter-spacing:-.02em}
+.close img{width:100%;height:auto}
+
+footer{padding-block:32px;border-top:1px solid var(--hair);color:var(--text2)}
+footer .wrap{display:flex;align-items:center;gap:16px 28px}
+footer img{width:auto;height:40px}
+footer p{margin-right:auto}
+footer p span{display:block;color:var(--text3)}
+footer a{padding:10px 0;white-space:nowrap;transition:color .16s var(--ease)}
+footer a:hover{color:var(--text)}
+
+.mbar{display:none}
+
+@media(min-width:1001px) and (max-width:1160px){
+ .links{gap:18px}
+ .links a:last-child{display:none}
+}
+@media(max-width:1000px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 20px 24px;background:var(--night);border-bottom:1px solid var(--hair)}
+ .links a,header.solid .links a{padding:12px 0;border-bottom:1px solid var(--hair);font-weight:600;font-stretch:75%;font-size:32px;line-height:36px;color:var(--text)}
+ header.open .links{display:flex}
+ #menu{display:inline-flex}
+ nav{gap:12px}
+ nav>.btn.small{display:none}
+ nav>.btn.small.chat{display:inline-flex;width:44px;min-height:44px;margin-right:0}
+ .hero-in>*,.hero .lead{max-width:44%}
+ .room{grid-template-columns:minmax(0,1fr);gap:64px}
+ .who{grid-template-columns:minmax(0,1fr);gap:48px}
+ .who .print{max-width:480px}
+ .crew{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:64px}
+ .key img{width:100%;max-width:560px;margin-left:0}
+ .results{gap:16px}
+ .tag{font-size:36px;line-height:36px}
+ .desk{grid-template-columns:minmax(0,1fr)}
+ .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .vis{grid-template-columns:minmax(0,1fr);gap:64px}
+ .tower{position:relative;right:auto;bottom:auto;width:min(448px,82%);margin-left:10px}
+ .cols span{padding-left:12px}
+ .cell{padding-inline:12px}
+ .close .wrap{grid-template-columns:minmax(0,1fr) 200px;gap:32px}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 40px)}
+ section{padding-block:80px}
+ .head{margin-bottom:32px}
+ .lead{margin-top:16px;font-size:18px;line-height:28px}
+ nav{height:64px}
+ .hero{align-items:start;min-height:100svh;padding-block:104px calc(82vw + 88px)}
+ .hero-in>*,.hero .lead{max-width:none}
+ .hero .lead{margin-top:20px;font-size:19px;line-height:28px}
+ .hero .acts{margin-top:24px}
+ .hero .now{margin-top:24px}
+ .hero .btn{flex:1 1 auto}
+ .still{background-image:url(assets/hero-plate-phone.webp);background-position:50% 100%}
+ .hint{right:0;left:0;bottom:16px;text-align:center}
+ .bill{margin-inline:-20px}
+ .bill a{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:20px}
+ .bill p{grid-row:2;grid-column:1/-1}
+ .bill span{font-size:0;gap:0}
+ .bill svg{width:20px;height:20px}
+ .mk b{width:28px;height:28px;font-size:16px;box-shadow:0 0 0 3px var(--night)}
+ .say{margin-top:32px;font-size:24px;line-height:32px}
+ .facts div{grid-template-columns:120px minmax(0,1fr)}
+ .pics{grid-template-columns:minmax(0,1fr);margin-top:72px}
+ .key div{padding-left:0}
+ #reviews h2{text-indent:0}
+ .tally{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
+ .tally svg{height:56px}
+ .results{grid-template-columns:minmax(0,1fr);gap:48px;margin-top:56px}
+ .voices{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:48px}
+ .crew h3{font-size:48px;line-height:44px}
+ .tabs{gap:4px}
+ .tabs button{padding:12px;border-radius:8px;text-align:center}
+ .tabs b{font-size:22px;line-height:24px}
+ .tabs small{display:none}
+ .tool{min-height:0;padding:24px 20px}
+ .tool h3{font-size:40px;line-height:40px}
+ #qres h3{font-size:64px;line-height:60px}
+ .opts{grid-template-columns:minmax(0,1fr);margin-top:24px}
+ .opts button{min-height:56px}
+ .duo{grid-template-columns:minmax(0,1fr);gap:32px}
+ .cols{display:none}
+ .tier{grid-template-columns:repeat(4,minmax(0,1fr));margin-inline:-20px;padding:20px 12px 12px}
+ .tier .what{grid-column:1/-1;padding:0 8px 8px}
+ .tier.rec{padding-top:48px}
+ .tier.rec .what{padding-top:0}
+ .tier .rec-tag{left:20px}
+ .cell{min-height:64px;padding:8px;border-radius:8px;font-size:clamp(23px,6.9vw,28px);line-height:32px}
+ .cell small{display:block;font-size:15px;line-height:20px}
+ .extras{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:48px}
+ .under{flex-direction:column;align-items:stretch}
+ .ticket{--cut:104px;grid-template-columns:minmax(0,1fr);
+  -webkit-mask-image:radial-gradient(circle 14px at 0 calc(100% - var(--cut)),transparent 13px,#000 14px),radial-gradient(circle 14px at 100% calc(100% - var(--cut)),transparent 13px,#000 14px);
+  mask-image:radial-gradient(circle 14px at 0 calc(100% - var(--cut)),transparent 13px,#000 14px),radial-gradient(circle 14px at 100% calc(100% - var(--cut)),transparent 13px,#000 14px)}
+ form{padding:32px 20px 28px}
+ .stub{flex-direction:row;height:var(--cut);padding:0 20px;border-left:0;border-top:2px dashed rgba(20,17,10,.5)}
+ .stub b{writing-mode:horizontal-tb;font-size:48px;line-height:1;padding-top:8px}
+ .stub img{width:64px}
+ .close .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+ .close img{width:200px}
+ .acts .btn{flex:1 1 auto}
+ footer{padding-block:32px 112px}
+ footer .wrap{flex-wrap:wrap}
+ footer p{flex:1 1 calc(100% - 100px)}
+ .mbar{display:flex;position:fixed;left:20px;right:20px;bottom:16px;z-index:40;box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 8px 24px rgba(0,0,0,.6);transition:transform .3s var(--ease),opacity .3s var(--ease)}
+ .mbar.away{transform:translateY(12px);opacity:0;pointer-events:none;visibility:hidden}
+}
+@media(max-width:360px){
+ nav,.brand{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json" id="gym-data">
+{"@context":"https://schema.org","@type":"ExerciseGym","@id":"https://arshanalikhan.github.io/gym-idea-version-2/#gym","name":"Alpha Fitness By Harsh Tomar","alternateName":["Alpha Fitness","अल्फा फिटनेस बाय हर्ष तोमर"],"description":"Strength floor, cardio, steam bath and personal training at S Tower, Pilibhit City Center. Memberships from ₹1,500 a month.","url":"https://arshanalikhan.github.io/gym-idea-version-2/","image":["https://arshanalikhan.github.io/gym-idea-version-2/assets/share.jpg","https://arshanalikhan.github.io/gym-idea-version-2/assets/gym-strength.webp"],"telephone":"+91 91190 90679","email":"alphafitnesspbt@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1st floor, S Tower, Pilibhit City Center, near Reliance Smart Point","addressLocality":"Pilibhit","addressRegion":"Uttar Pradesh","postalCode":"262001","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":28.6421534,"longitude":79.818416},"hasMap":"https://maps.app.goo.gl/WJwdQtp3mwnAosBg6","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"06:00","closes":"11:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:30","closes":"22:00"}],"priceRange":"₹1,500 to ₹25,000","currenciesAccepted":"INR","makesOffer":[{"@type":"Offer","name":"Silver membership, 1 month","price":1500,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 3 months","price":4000,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 6 months","price":7500,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 12 months","price":12000,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 1 month","price":2500,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 3 months","price":6500,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 6 months","price":11000,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 12 months","price":18000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 1 month","price":3500,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 3 months","price":9000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 6 months","price":15000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 12 months","price":25000,"priceCurrency":"INR"}],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true},{"@type":"LocationFeatureSpecification","name":"Steam bath","value":true},{"@type":"LocationFeatureSpecification","name":"Washrooms","value":true},{"@type":"LocationFeatureSpecification","name":"RO drinking water","value":true}],"employee":{"@type":"Person","name":"Harsh Tomar","jobTitle":"Owner and coach"},"sameAs":["https://www.instagram.com/alpha_fitness_pbt/","https://www.facebook.com/profile.php?id=61567520555210"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+ <nav class="wrap" aria-label="Main">
+  <a class="brand" href="#home"><img src="assets/logo-mark.png" width="192" height="177" alt="">Alpha Fitness</a>
+  <div class="links" id="links">
+   <a href="#programs">Programs</a><a href="#space">The space</a><a href="#trainer">Trainer</a><a href="#reviews">Reviews</a><a href="#tools">Your numbers</a><a href="#membership">Membership</a><a href="#visit">Visit</a>
+  </div>
+  <a class="btn small chat" data-wa href="https://wa.me/919119090679?text=Hi%20Alpha%20Fitness%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  <a class="btn small" href="#visit">Book a visit</a>
+  <button class="btn" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+ </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+ <canvas id="gl" role="img" aria-label="A black weight plate with gold lettering, hanging on a gold wall"></canvas>
+ <div class="wrap hero-in">
+  <h1>Get strong<br>in Pilibhit</h1>
+  <p class="lead">Strength, cardio and personal training at Alpha Fitness by Harsh Tomar</p>
+  <div class="acts">
+   <a class="btn black" href="#visit">Book a visit</a>
+   <a class="btn line" href="#membership">See prices</a>
+  </div>
+  <p class="now"><span data-open><i class="disc"></i></span><a class="link offer" href="#membership" hidden>New Year offer, up to 20% off</a></p>
+ </div>
+ <p class="hint" id="hint">Drag to spin</p>
+</section>
+
+<section id="programs">
+ <div class="wrap">
+  <div class="head">
+   <h2>Train with a plan</h2>
+   <p class="lead">Come for the weights, the cardio or a coach of your own.</p>
+  </div>
+  <ul class="bill" id="bill"></ul>
+ </div>
+</section>
+
+<section id="space">
+ <div class="wrap">
+  <div class="head">
+   <h2>The training floor</h2>
+   <p class="lead">Three air-conditioned areas. Pick one to see it and which plan opens it.</p>
+  </div>
+  <div class="room">
+   <div class="plan" id="plan">
+    <svg viewBox="0 0 1000 640" role="img" aria-label="Sketch of the gym from above: a strength floor, cardio machines along the front windows and a steam bath">
+     <defs><pattern id="tiles" x="12" y="12" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#f2ecdf" stroke-opacity=".06" stroke-width="2"/></pattern></defs>
+     <rect x="6" y="6" width="988" height="628" fill="#13110e"/>
+     <rect x="6" y="6" width="988" height="628" fill="url(#tiles)"/>
+
+     <g class="sta" data-i="0">
+      <rect class="pad" x="28" y="220" width="684" height="398" rx="4"/>
+      <!-- dumbbell rack along the wall -->
+      <rect x="44" y="242" width="94" height="354" rx="4" fill="#0f0d0a"/>
+      <g id="dbs"></g>
+      <!-- bench press on its platform -->
+      <g transform="translate(108 186) scale(.82)">
+       <rect x="110" y="140" width="300" height="300" rx="4" fill="#0f0d0a"/>
+       <g class="steel"><rect x="196" y="206" width="10" height="160"/><rect x="314" y="206" width="10" height="160"/><rect x="192" y="196" width="18" height="18"/><rect x="310" y="196" width="18" height="18"/><rect x="192" y="358" width="18" height="18"/><rect x="310" y="358" width="18" height="18"/><rect x="200" y="201" width="120" height="8"/></g>
+       <rect x="96" y="279" width="328" height="6" rx="3" fill="#6b6453"/>
+       <rect class="lift" x="132" y="232" width="14" height="100" rx="4"/><rect class="lift" x="150" y="232" width="14" height="100" rx="4"/><rect class="lift" x="356" y="232" width="14" height="100" rx="4"/><rect class="lift" x="374" y="232" width="14" height="100" rx="4"/>
+      </g>
+      <!-- flat bench -->
+      <g transform="translate(110 176) scale(.82)">
+       <g class="steel"><rect x="524" y="226" width="16" height="16"/><rect x="604" y="226" width="16" height="16"/><rect x="532" y="404" width="80" height="10"/></g>
+       <rect class="lift" x="546" y="214" width="52" height="194" rx="12"/>
+       <rect x="452" y="231" width="240" height="6" rx="3" fill="#6b6453"/>
+       <rect class="lift" x="474" y="190" width="14" height="88" rx="4"/><rect class="lift" x="656" y="190" width="14" height="88" rx="4"/>
+      </g>
+     </g>
+
+     <!-- treadmills, stair climber, cross trainer and bikes, facing the windows -->
+     <g class="sta" data-i="1">
+      <rect class="pad" x="28" y="26" width="684" height="166" rx="4"/>
+      <g transform="translate(52 40)"><rect class="lift" width="58" height="130" rx="8"/><rect x="10" y="26" width="38" height="94" rx="3" fill="#13110e"/><rect x="-4" y="8" width="66" height="10" rx="5" class="steel"/></g><g transform="translate(136 40)"><rect class="lift" width="58" height="130" rx="8"/><rect x="10" y="26" width="38" height="94" rx="3" fill="#13110e"/><rect x="-4" y="8" width="66" height="10" rx="5" class="steel"/></g><g transform="translate(220 40)"><rect class="lift" width="58" height="130" rx="8"/><rect x="10" y="26" width="38" height="94" rx="3" fill="#13110e"/><rect x="-4" y="8" width="66" height="10" rx="5" class="steel"/></g>
+      <g transform="translate(312 44)"><rect class="lift" width="60" height="104" rx="6"/><path d="M8 28h44M8 46h44M8 64h44M8 82h44" stroke="#13110e" stroke-width="4"/><rect x="-4" y="4" width="68" height="10" rx="5" class="steel"/></g>
+      <g transform="translate(406 40)"><rect x="24" width="8" height="126" rx="3" class="steel"/><circle class="lift" cx="28" cy="26" r="20"/><rect class="lift" x="4" y="58" width="16" height="52" rx="8"/><rect class="lift" x="36" y="44" width="16" height="52" rx="8"/></g>
+      <g transform="translate(492 44)"><rect x="12" y="10" width="8" height="92" rx="3" class="steel"/><rect y="6" width="32" height="9" rx="4" class="steel"/><ellipse class="lift" cx="16" cy="36" rx="8" ry="22"/><path class="lift" d="M16 74c9 0 13 7 13 16s-6 14-13 14-13-5-13-14 4-16 13-16z"/></g><g transform="translate(552 44)"><rect x="12" y="10" width="8" height="92" rx="3" class="steel"/><rect y="6" width="32" height="9" rx="4" class="steel"/><ellipse class="lift" cx="16" cy="36" rx="8" ry="22"/><path class="lift" d="M16 74c9 0 13 7 13 16s-6 14-13 14-13-5-13-14 4-16 13-16z"/></g>
+     </g>
+
+     <g class="sta" data-i="2">
+      <rect class="pad" x="752" y="12" width="236" height="284"/>
+      <path class="lift" d="M786 34H962a6 6 0 0 1 6 6V262a6 6 0 0 1-6 6H926a6 6 0 0 1-6-6V82H786a6 6 0 0 1-6-6V40a6 6 0 0 1 6-6z"/>
+      <path class="vapour" d="M800 268c-14-18 14-32 0-50s14-32 0-50M838 268c-14-18 14-32 0-50s14-32 0-50M876 268c-14-18 14-32 0-50s14-32 0-50"/>
+     </g>
+
+     <!-- front desk -->
+     <path d="M792 394h132a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H792a6 6 0 0 1-6-6v-28a6 6 0 0 1 6-6z" fill="#2c2820"/><circle cx="858" cy="364" r="17" fill="#2c2820"/>
+
+     <!-- walls. The top one is glass behind fins, like the front of the building -->
+     <path d="M994 612V634H6V6H994V500" fill="none" stroke="#d9b24a" stroke-width="12"/>
+     <path d="M34 6H712" stroke="#0b0a08" stroke-width="12" stroke-dasharray="7 15"/>
+     <path d="M746 12V188M746 252V300H988" fill="none" stroke="#d9b24a" stroke-width="6"/>
+     <path d="M994 500H882" stroke="#d9b24a" stroke-width="6"/>
+     <path d="M882 500A112 112 0 0 0 994 612" fill="none" stroke="#d9b24a" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 8"/>
+    </svg>
+    <p class="note">A sketch, not to scale</p>
+   </div>
+   <ul class="key" id="key"></ul>
+  </div>
+  <div class="pics">
+   <figure><img src="assets/gym-dumbbells.webp" width="1080" height="720" loading="lazy" alt="Two long racks of dumbbells at Alpha Fitness"><figcaption>Two full sets of dumbbells, up to 50 kg</figcaption></figure>
+   <figure><img src="assets/gym-open-floor.webp" width="1080" height="720" loading="lazy" alt="Open wooden floor at Alpha Fitness with battle ropes, medicine balls and mirrors"><figcaption>Open floor with battle ropes and medicine balls</figcaption></figure>
+   <figure><img src="assets/gym-washroom.webp" width="603" height="402" loading="lazy" alt="Washroom at Alpha Fitness with a gold wall, a lit round mirror, a basin and an RO water machine"><figcaption>Washrooms and RO drinking water</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="wall" id="trainer">
+ <div class="wrap who">
+  <div>
+   <h2>Harsh Tomar</h2>
+   <p class="lead">Owner and coach at Alpha Fitness</p>
+   <p class="say">One client went from 107 kg to 95 kg in 5 months of personal training here</p>
+   <p><a class="link" href="#reviews">See the photos</a></p>
+   <dl class="facts">
+    <div><dt>Certified by</dt><dd>ISSA, the International Sports Sciences Association</dd></div>
+    <div><dt>Coaches</dt><dd>Training and nutrition</dd></div>
+    <div><dt>Personal training</dt><dd>One to one, for 4 or 12 weeks</dd></div>
+    <div><dt>Contest prep</dt><dd>Level 1 certificate from Team Boss Fitness Academy</dd></div>
+   </dl>
+  </div>
+  <figure class="print"><img src="assets/harsh-tomar.webp" width="1020" height="1275" loading="lazy" alt="Harsh Tomar pointing at a framed certificate with his name on it, next to the man presenting it"><figcaption>Harsh, left, with his contest prep certificate</figcaption></figure>
+ </div>
+ <div class="wrap crew">
+  <figure class="print"><img src="assets/team.webp" width="666" height="434" loading="lazy" alt="Four men in white shirts in front of the neon Alpha Fitness lion, three of them in the gym polo"></figure>
+  <div>
+   <h3>The team</h3>
+   <p>Rehan Usmani, an athlete from Pilibhit, joined as a trainer in April 2026. The photo is from his welcome post.</p>
+   <p>Ladies' batches have a certified female coach.</p>
+  </div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="head">
+   <h2>“Best gym in Pilibhit”</h2>
+   <p class="lead">Rohit Patel on Google, where 58 of the 64 reviews give all five stars. The gym scores 4.8 out of 5.</p>
+  </div>
+  <p class="note">What people bring up most, one mark for each review</p>
+  <ul class="tally"><li><svg viewBox="0 0 154 72" aria-hidden="true"><path d="M5.2 5.6L5.5 61.9M23.7 7.4L27.1 65.8M44.8 6.3L44.2 62.7M62.0 5.6L61.6 66.6M4.0 56.0L66.0 19.8M96.9 6.2L95.0 64.8M115.7 10.1L116.9 61.5M134.3 9.0L134.0 62.1"/></svg><b>Trainers</b><span>8 reviews</span></li><li><svg viewBox="0 0 135 72" aria-hidden="true"><path d="M5.9 5.5L8.2 66.2M25.1 6.8L27.0 64.4M45.1 10.1L44.0 63.5M63.3 7.6L61.3 62.8M4.0 55.9L66.0 15.3M94.6 8.8L94.9 64.2M114.9 7.1L117.5 62.2"/></svg><b>Ambiance</b><span>7 reviews</span></li><li><svg viewBox="0 0 116 72" aria-hidden="true"><path d="M5.7 6.2L6.7 62.7M24.6 9.5L24.1 64.4M45.2 5.6L41.8 62.4M63.8 8.7L61.7 63.0M4.0 52.1L66.0 17.8M94.6 9.2L98.0 66.7"/></svg><b>Cleanliness</b><span>6 reviews</span></li><li><svg viewBox="0 0 83 72" aria-hidden="true"><path d="M6.7 10.8L3.6 62.7M26.4 9.7L24.6 66.7M44.4 9.9L43.0 62.1M62.8 5.8L62.4 66.8"/></svg><b>Equipment</b><span>4 reviews</span></li></ul>
+  <div class="results">
+   <figure class="result">
+    <div class="pair">
+     <div><img src="assets/member-1-before.webp" width="305" height="646" loading="lazy" alt="A member before training, face blurred"><span class="tag"><small>Before</small>107 kg</span></div>
+     <div><img src="assets/member-1-after.webp" width="305" height="646" loading="lazy" alt="The same member after five months, face blurred"><span class="tag"><small>After</small>95 kg</span></div>
+    </div>
+    <figcaption><h3>12 kg lighter in 5 months</h3>Personal training with Harsh. <a class="link" href="https://www.instagram.com/alpha_fitness_pbt/p/Dc6gf_PzpPo/" target="_blank" rel="noopener">See the post</a></figcaption>
+   </figure>
+   <figure class="result">
+    <div class="pair">
+     <div><img src="assets/member-2-before.webp" width="454" height="962" loading="lazy" alt="A member at the gym before her training"><span class="tag"><small>Before</small>64 kg</span></div>
+     <div><img src="assets/member-2-after.webp" width="454" height="962" loading="lazy" alt="The same member at the gym after losing 11 kg"><span class="tag"><small>After</small>53 kg</span></div>
+    </div>
+    <figcaption><h3>11 kg lighter</h3>Shared by the gym in July 2026. <a class="link" href="https://www.instagram.com/alpha_fitness_pbt/p/Da4btOfxnUV/" target="_blank" rel="noopener">See the post</a></figcaption>
+   </figure>
+  </div>
+  <ul class="voices">
+   <li><b>Nav Agarwal</b>Lost fat training here, and found the place clean</li>
+   <li><b>Krati Maheshwari</b>Rates the equipment and the trainers, and finds it motivating</li>
+   <li><b>Hammad Tarique</b>Enjoyed it, and thinks it suits people who love fitness</li>
+  </ul>
+  <p class="note">In short, from their Google reviews. <a class="link" href="https://maps.app.goo.gl/WJwdQtp3mwnAosBg6" target="_blank" rel="noopener">Read them in full</a></p>
+ </div>
+</section>
+
+<section id="tools">
+ <div class="wrap">
+  <div class="head">
+   <h2>Know where you start</h2>
+   <p class="lead">Three quick tools. Bring the results to your first visit.</p>
+  </div>
+  <div class="desk">
+   <div class="tabs" role="tablist" aria-label="Tools">
+    <button type="button" role="tab" id="t-quiz" aria-controls="p-quiz" aria-selected="true"><b>Your plan</b><small>Three questions, one match</small></button>
+    <button type="button" role="tab" id="t-bmi" aria-controls="p-bmi" aria-selected="false" tabindex="-1"><b>BMI check</b><small>From your height and weight</small></button>
+    <button type="button" role="tab" id="t-cal" aria-controls="p-cal" aria-selected="false" tabindex="-1"><b>Calories</b><small>To lose, keep or build</small></button>
+   </div>
+
+   <div class="tool" id="p-quiz" role="tabpanel" aria-labelledby="t-quiz">
+    <div id="ask">
+     <div class="dots" id="qdots"></div>
+     <h3 id="qq" tabindex="-1"></h3>
+     <div class="opts" id="qo"></div>
+    </div>
+    <div id="qres" hidden>
+     <p class="step">Your match</p>
+     <h3 id="qrn" tabindex="-1"></h3>
+     <p class="price" id="qrp"></p>
+     <p class="what" id="qrd"></p>
+     <div class="acts"><a class="btn gold" href="#visit" id="qbook">Book a visit for this</a><button class="btn" id="qagain" type="button">Start again</button></div>
+    </div>
+   </div>
+
+   <div class="tool" id="p-bmi" role="tabpanel" aria-labelledby="t-bmi" hidden>
+    <div class="duo">
+     <div class="fields">
+      <label class="slide" for="bh"><span>Height <output id="bho" for="bh">170 cm</output></span><input id="bh" type="range" min="130" max="210" step="1" value="170"></label>
+      <label class="slide" for="bw"><span>Weight <output id="bwo" for="bw">70 kg</output></span><input id="bw" type="range" min="35" max="160" step="1" value="70"></label>
+     </div>
+     <div class="dial">
+      <svg viewBox="0 0 400 216" aria-hidden="true" id="gsvg"></svg>
+      <p><b class="figure" id="bv">24.2</b><span id="bc">Healthy range</span></p>
+     </div>
+    </div>
+    <p class="note">General adult ranges from the World Health Organization. BMI doesn't count muscle, so a strong lifter can read high.</p>
+   </div>
+
+   <div class="tool" id="p-cal" role="tabpanel" aria-labelledby="t-cal" hidden>
+    <div class="duo">
+     <div class="fields">
+      <div class="two">
+       <label for="ca">Age<input id="ca" type="number" inputmode="numeric" min="15" max="90" value="25"></label>
+       <label for="cs">Sex<select id="cs"><option value="m">Male</option><option value="f">Female</option></select></label>
+      </div>
+      <div class="two">
+       <label for="ch">Height (cm)<input id="ch" type="number" inputmode="decimal" min="100" max="230" value="170"></label>
+       <label for="cw">Weight (kg)<input id="cw" type="number" inputmode="decimal" min="25" max="250" value="70"></label>
+      </div>
+      <label for="cl">How active are you?<select id="cl"><option value="1.2">Mostly sitting</option><option value="1.375" selected>Train 1 to 3 days a week</option><option value="1.55">Train 3 to 5 days a week</option><option value="1.725">Train 6 to 7 days a week</option></select></label>
+     </div>
+     <div class="bars">
+      <div class="main"><p>To stay the same weight <b id="cv"></b></p><i id="cb0"></i></div>
+      <div><p>To lose fat <b id="cl1"></b></p><i id="cb1"></i></div>
+      <div><p>To build muscle <b id="cl2"></b></p><i id="cb2"></i></div>
+     </div>
+    </div>
+    <p class="note">Calories a day, a rough estimate using the Mifflin-St Jeor formula. Your coach can fine-tune it with you.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="membership">
+ <div class="wrap">
+  <div class="head">
+   <h2>The price list</h2>
+   <p class="lead">Pick what you want to use and for how long.</p>
+   <p class="lead offer" hidden><b>New Year offer</b> 10% off 3 months, 15% off 6 months, 20% off 12 months, and 2 extra weeks on 12 weeks of personal training.</p>
+  </div>
+  <div class="board" id="board" role="radiogroup" aria-label="Membership prices"></div>
+  <div class="under">
+   <p class="total" id="total" aria-live="polite"></p>
+   <button class="btn gold" type="button" id="choose">Choose this plan</button>
+  </div>
+  <ul class="extras">
+   <li>10% off for couples who join together</li>
+   <li>You can freeze your plan when you need a break</li>
+   <li>Ladies' batches with a certified female coach</li>
+  </ul>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="head">
+   <h2>Come see the floor</h2>
+   <p class="lead">Drop in, look around and talk to Harsh about your goals.</p>
+  </div>
+  <div class="vis">
+   <dl class="where">
+    <div><dt>Address</dt><dd>S Tower, 1st floor, Pilibhit City Center, near Reliance Smart Point, Pilibhit 262001</dd><dd><a class="link" href="https://maps.app.goo.gl/WJwdQtp3mwnAosBg6" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
+    <div><dt>Opening hours</dt><dd>Monday to Saturday</dd><dd id="hours">6 to 11 AM and 5:30 to 10 PM</dd><dd class="now"><span data-open><i class="disc"></i></span></dd><dd class="note">On festival days, call before you come</dd></div>
+    <div><dt>Call or WhatsApp</dt><dd><a class="link" href="tel:+919119090679">91190 90679</a><a class="link" data-wa href="https://wa.me/919119090679?text=Hi%20Alpha%20Fitness%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="WhatsApp 91190 90679">WhatsApp</a></dd><dd><a class="link" href="tel:+919870630040">98706 30040</a><a class="link" href="https://wa.me/919870630040?text=Hi%20Alpha%20Fitness%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="WhatsApp 98706 30040">WhatsApp</a></dd></div>
+    <div><dt>Follow</dt><dd><a class="link" href="https://www.instagram.com/alpha_fitness_pbt/" target="_blank" rel="noopener">@alpha_fitness_pbt on Instagram</a></dd><dd><a class="link" href="https://www.facebook.com/profile.php?id=61567520555210" target="_blank" rel="noopener">Alpha Fitness on Facebook</a></dd></div>
+    <div><dt>Reviews</dt><dd><a class="link" href="https://maps.app.goo.gl/WJwdQtp3mwnAosBg6" target="_blank" rel="noopener">4.8 on Google from 64 reviews</a></dd></div>
+   </dl>
+   <div class="pass">
+   <div class="tower" id="tower">
+    <img src="assets/gym-outside.webp" width="1100" height="847" loading="lazy" alt="S Tower at night, two gym floors glowing gold behind black fins, with the lit Alpha Fitness lion sign">
+    <img class="glow" src="assets/gym-outside-glow.webp" width="440" height="296" loading="lazy" alt="">
+   </div>
+   <div class="ticket wall">
+    <form id="book" novalidate>
+     <h3>Book a visit</h3>
+     <label for="fname">Your name<input id="fname" name="fname" autocomplete="name" required></label>
+     <div class="two">
+      <label for="fday">Preferred day<input id="fday" name="fday" type="date"></label>
+      <label for="ftime">Time<select id="ftime" name="ftime"><option>Morning, 6 to 11 AM</option><option>Evening, 5:30 to 10 PM</option></select></label>
+     </div>
+     <label for="fgoal">Your goal<select id="fgoal" name="fgoal"><option>Get stronger</option><option>Lose fat</option><option>Train and eat right</option><option>Coaching just for me</option><option>Not sure yet</option></select></label>
+     <label for="fnote">Anything else<textarea id="fnote" name="fnote"></textarea></label>
+     <button class="btn black" type="submit">Send on WhatsApp</button>
+     <div><div role="status"><p id="msg" hidden></p></div><p class="note">This opens WhatsApp with your message ready to send</p></div>
+    </form>
+    <div class="stub" aria-hidden="true"><b>Visit pass</b><img src="assets/logo-mark.png" width="192" height="177" alt=""></div>
+   </div>
+   </div>
+  </div>
+  <figure class="map">
+   <a href="https://maps.app.goo.gl/WJwdQtp3mwnAosBg6" target="_blank" rel="noopener" aria-label="Get directions to Alpha Fitness in Google Maps">
+    <svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+     <rect width="1200" height="460" fill="#d9b24a"/>
+     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#c39f3f" stroke-width="26" d="M204 -37L184 -7L152 22L128 31L112 32L94 26L83 13L83 -5L94 -16L128 -41"/>
+      <path stroke="#b08d34" stroke-width="5" d="M-1 382L32 451L-8 478L-25 498M940 -45L1037 31L975 113L959 120L923 162M478 322L457 372L440 399L436 399L419 385L403 401M506 394L423 512M73 311L217 256L230 253L241 260L311 317L313 322L316 342M839 487L827 503M954 409L919 443L912 452L893 465L885 466L866 475L876 495M893 465L932 521M997 392L1045 461L1047 468L1044 505M726 374L769 417L786 413L805 395M631 515L651 467L716 383L726 374L746 360L760 359L769 356L797 373L804 372L842 338L847 337L858 343L862 343L904 310L938 291L942 290M769 356L801 320L867 251L855 240L841 244L804 212M624 292L728 337L739 346L749 359M877 222L927 270L931 271L952 262L971 257L986 258L1006 264L1026 275L1046 289L1059 305L1062 316L1062 342L1054 373L1043 391L1043 396L1049 407L1049 411L993 451M805 42L886 134L889 135L892 134L910 119L936 91M1232 186L1163 165L1032 108L1024 108L992 123L975 126L832 6M934 -37L875 41M1000 3L966 45L963 45L938 26M1126 64L1135 46M1088 -34L1150 9L1166 -28L1157 -38M1215 491L1166 441M1138 494L1132 473L1126 463M553 172L386 53L344 20M586 307L589 277L588 273L548 248L521 218L527 206L553 172L601 116L608 115L612 117L661 163L661 173L641 205L672 231M326 43L248 -61M373 -93L325 -26M408 -69L514 8M365 88L386 53M493 38L387 -37M544 -38L429 134M366 -10L476 66M352 9L300 -58M950 461L984 438M971 419L1034 512M913 450L953 502M452 290L441 240M435 294L418 228L468 163M426 327L421 301L423 298L466 287L468 285L460 241M438 400L455 414M419 385L428 368L444 325M335 339L463 455M310 343L380 412L382 417L380 436L368 465M347 302L368 335M286 272L267 260L263 255L284 221L290 219L294 223L309 244L324 273L327 280L332 316L343 338M1150 402L1193 373M1220 412L1176 349M893 189L923 162M818 302L842 327L847 337M960 260L961 274L976 274M1084 40L1138 71M1074 85L1124 111M1076 128L1101 71M1056 86L1114 -6L1145 -39M1095 22L1146 52M1150 9L1148 16L1143 27M1067 -7L1043 -25L1066 -57M1088 -34L1037 31M925 41L972 -19M822 175L824 141L853 140L856 136L857 101M841 280L885 324M717 332L729 308L732 308L746 314M683 318L704 277L708 277L726 285M800 373L820 394L835 422M1050 210L1072 226L1074 226L1080 217M1063 204L1099 231M1115 144L1100 216L1098 246L1087 320M1043 304L1043 287M955 306L977 300L1059 305M942 290L946 293L958 311L958 314L920 337L883 366L880 367L878 365L860 343M1014 373L1046 386M1055 372L1065 370L1077 383M1049 407L1064 428M975 257L984 219L987 215L989 215L1092 285M1018 234L1027 219M1044 168L1067 123M995 154L1014 165L1034 180M986 185L1005 195L1020 207M941 179L966 149L993 167M941 180L976 199L980 197L991 176L997 140L1004 125L1004 118M893 236L940 181L940 178L923 162M858 241L877 222L887 209L865 192M686 211L741 251M714 171L773 233L774 238L760 254L761 259L783 282L784 297L773 318L781 325L795 327M614 213L661 247M663 119L673 133L658 161M574 78L602 108L606 114M512 91L582 139M429 -99L534 -23M387 -37L326 43L323 56L326 60L527 206M640 28L749 121M669 -4L785 71M804 478L827 503M666 477L716 416L718 417L747 449M792 409L812 441L818 469M651 467L688 491M738 493L743 487M119 293L141 364M199 262L232 352M131 332L213 299M-44 159L-19 154L-14 157L21 201L27 203L160 142M22 63L9 132L9 140L15 166M-0 174L152 105L177 87M10 127L22 127L32 125L129 80L132 80L160 142L185 170L196 188L214 257M53 115L66 144L78 180M-6 52L-5 72L-17 155M-122 69L-8 98M139 199L76 219L62 232L21 251L18 249L3 228L-17 206L-20 205L-25 248L-32 263M-33 269L-22 302L-5 343L-1 382M-44 250L-26 251M-24 247L9 236M96 213L108 244L131 289M328 287L290 275L286 272L307 241M110 248L142 236L162 276M302 471L263 442L205 491M141 364L161 417L172 439L220 478M171 437L215 390L232 356M147 478L177 443M1037 31L1073 58M-50 433L17 419M-32 468L-14 485L17 508M32 448L41 443L44 443L80 492M26 497L36 486L52 497M32 451L60 488L59 491M255 197L231 230L230 234L234 255M160 142L231 77L241 73"/>
+      <path stroke="#6b531c" stroke-width="8" d="M619 303L-59 389M618 316L561 440L521 512M335 437L272 502M232 352L232 356L335 437L408 499M1044 505L1092 474L1126 463L1238 402"/>
+      <path stroke="#6b531c" stroke-width="7" stroke-dasharray="2 11" stroke-linecap="butt" d="M1083 718L1113 275L1125 210L1169 69L1205 -15L1240 -75"/><path stroke="#6b531c" stroke-width="2" d="M1083 718L1113 275L1125 210L1169 69L1205 -15L1240 -75"/>
+      <path stroke="#14110a" stroke-width="11" d="M597 519L619 303L624 292L632 287L639 278L749 121L888 -73"/>
+     </g>
+     <g fill="#46370f" font-size="16" font-weight="500" text-anchor="middle">
+      <text transform="translate(747 124) rotate(-55)" y="-14">NH 731K</text>
+      <text transform="translate(1129 275)" text-anchor="start">Railway</text>
+     </g>
+     <circle class="ping" cx="600" cy="230" r="34" fill="none" stroke="#14110a" stroke-width="3"/>
+     <circle cx="600" cy="230" r="34" fill="#14110a" stroke="#14110a" stroke-width="3"/>
+     <image href="assets/logo-mark.png" x="576" y="208" width="48" height="44"/>
+     <text x="600" y="182" text-anchor="middle" font-size="20" font-weight="600" fill="#14110a" stroke="#d9b24a" stroke-width="6" paint-order="stroke">Alpha Fitness</text>
+    </svg>
+    <span class="btn black">Get directions</span>
+   </a>
+   <figcaption>S Tower stands just off NH 731K. <a class="link" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Streets © OpenStreetMap contributors</a></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="close" id="end">
+ <div class="wrap">
+  <div>
+   <h2>Your first rep starts here</h2>
+   <div class="acts"><a class="btn gold" href="#visit">Book a visit</a></div>
+  </div>
+  <img src="assets/logo-dark.png" width="535" height="736" loading="lazy" alt="Alpha Fitness by Harsh Tomar logo, a crowned lion holding a barbell">
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="assets/logo-mark.png" width="192" height="177" alt="">
+  <p>Alpha Fitness by Harsh Tomar<span>S Tower, Pilibhit City Center, Pilibhit</span></p>
+  <a href="tel:+919119090679">Call</a>
+  <a data-wa href="https://wa.me/919119090679?text=Hi%20Alpha%20Fitness%2C%20I%20have%20a%20question." target="_blank" rel="noopener">WhatsApp</a>
+  <a href="mailto:alphafitnesspbt@gmail.com">Email</a>
+  <a href="https://www.instagram.com/alpha_fitness_pbt/" target="_blank" rel="noopener">Instagram</a>
+  <a href="#home">Back to top</a>
+ </div>
+</footer>
+<a class="btn gold mbar away" id="mbar" href="#visit">Book a visit</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+/* gym facts: change prices, timings or the offer here */
+const PLANS={
+ Silver:{has:'Strength floor',cost:[1500,4000,7500,12000]},
+ Gold:{has:'Strength floor and cardio',cost:[2500,6500,11000,18000]},
+ Platinum:{has:'Strength floor, cardio, diet plan and steam bath',cost:[3500,9000,15000,25000]}
+};
+const LENGTHS=['1 month','3 months','6 months','12 months'],MONTHS=[1,3,6,12];
+const COACH='Personal training',COACHING=[['4 weeks',15000],['12 weeks',40000]];
+/* the offer takes itself off the page after this date. Its wording is in the lines marked class="offer" */
+const OFFER={until:'2027-01-15',off:[0,10,15,20],weeks:2};
+/* opening hours on a 24-hour clock, Monday to Saturday. The whole page follows this line */
+const HOURS=[['6:00','11:00'],['17:30','22:00']].map(s=>s.map(t=>t.split(':').reduce((h,m)=>h*60+ +m)));
+const WHATSAPP='919119090679';
+$$('[data-wa]').forEach(a=>a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Hi Alpha Fitness, I have a question.'));
+/* Google reads hours and prices from the gym-data block in the page head, so keep it the same as the lines above */
+try{
+ const el=$('#gym-data'),d=JSON.parse(el.textContent),t=m=>String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+ d.openingHoursSpecification=HOURS.map(([a,b])=>({'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],opens:t(a),closes:t(b)}));
+ d.makesOffer=Object.entries(PLANS).flatMap(([n,p])=>p.cost.map((c,i)=>({'@type':'Offer',name:n+' membership, '+LENGTHS[i],price:c,priceCurrency:'INR'})));
+ el.textContent=JSON.stringify(d);
+}catch(e){}
+
+const rupees=n=>'₹'+n.toLocaleString('en-IN');
+const offerOn=new Date()<new Date(OFFER.until+'T23:59:59+05:30');
+if(offerOn)$$('.offer').forEach(e=>e.hidden=false);
+const quote=(p,l)=>{
+ if(p===COACH){const[w,n]=COACHING[l];return{name:p+', '+w,line:rupees(n)+(offerOn&&l===1?`, with ${OFFER.weeks} extra weeks in the New Year offer`:'')}}
+ const n=PLANS[p].cost[l],off=offerOn?OFFER.off[l]:0;
+ return{name:p+', '+LENGTHS[l],line:off?`${rupees(n*(100-off)/100)} with the New Year offer, normally ${rupees(n)}`:rupees(n)+(l?`, about ${rupees(Math.round(n/MONTHS[l]/10)*10)} a month`:'')};
+};
+
+/* one line per topic in the form's message, the newest wins */
+const addNote=(k,v)=>{const n=$('#fnote');n.value=[...n.value.split('\n').filter(s=>s&&!s.startsWith(k+':')),k+': '+v].join('\n')};
+
+/* open or closed, always on Pilibhit time */
+const istNow=()=>{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return[p.weekday,p.hour*60+ +p.minute]};
+const clock=m=>(Math.floor(m/60)%12||12)+(m%60?':'+m%60:'')+(m<720?' AM':' PM');
+const span=([a,b])=>{const x=clock(a),y=clock(b);return(x.slice(-2)===y.slice(-2)?x.slice(0,-3):x)+' to '+y};
+$('#ftime').innerHTML=HOURS.map((s,i)=>`<option>${i?'Evening':'Morning'}, ${span(s)}</option>`).join('');
+$('#hours').textContent=HOURS.map(span).join(' and ');
+const status=()=>{
+ const[day,m]=istNow();
+ if(day!=='Sun')for(const[a,b]of HOURS){if(m<a)return[false,'Closed now, opens at '+clock(a)];if(m<b)return[true,'Open now, until '+clock(b)]}
+ return[false,`Closed now, opens ${day==='Sat'?'on Monday':'tomorrow'} at ${clock(HOURS[0][0])}`];
+};
+const drawStatus=()=>{const[open,t]=status();$$('[data-open]').forEach(e=>{e.firstElementChild.classList.toggle('on',open);let n=e.lastChild;if(n===e.firstElementChild)n=e.appendChild(new Text());if(n.data!==t)n.data=t})};
+drawStatus();setInterval(drawStatus,30000);
+
+/* programs */
+$('#bill').innerHTML=[
+ ['Strength floor','Benches, dumbbells up to 50 kg and plate-loaded machines, in every plan'],
+ ['Cardio','Treadmills, stair climber, cross trainer and bikes, in Gold and Platinum'],
+ ['Personal training','One-to-one coaching with your own training and diet plan, for 4 or 12 weeks'],
+ ["Ladies' batches",'Train with other women and a certified female coach'],
+ ['Online training','Coaching from Alpha Fitness when you can\'t come in']
+].map(([n,d])=>`<li><a href="#visit" data-prog="${n}"><h3>${n}</h3><p>${d}</p><span>Start with this<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></li>`).join('');
+$('#bill').addEventListener('click',e=>{const a=e.target.closest('a');if(a)addNote('Interested in',a.dataset.prog)});
+
+/* header */
+const head=$('#top'),menu=$('#menu');
+const setMenu=o=>{head.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.addEventListener('click',()=>setMenu(!head.classList.contains('open')));
+$('#links').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const links=$$('#links a'),secs=links.map(a=>$(a.getAttribute('href')));
+const onScroll=()=>{
+ head.classList.toggle('solid',scrollY>24);
+ let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+ links.forEach((a,i)=>i===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* floor plan */
+$('#dbs').innerHTML=[...Array(8)].map((_,i)=>{const k=.56+i*.036;return `<g transform="translate(91 ${268+i*43.2}) scale(${k.toFixed(3)})"><rect x="-22" y="-4" width="44" height="8" class="steel"/><rect class="lift" x="-46" y="-19" width="28" height="38" rx="5"/><rect class="lift" x="18" y="-19" width="28" height="38" rx="5"/></g>`}).join('');
+const stations=[
+ ['Strength floor',32.2,40.4,'Benches, plate-loaded machines and two full sets of dumbbells up to 50 kg','Every plan','gym-strength','The strength floor at Alpha Fitness, with bench press stations and yellow plate-loaded machines'],
+ ['Cardio',65,17,'Treadmills, a stair climber, cross trainers and bikes, along the front windows','Gold and Platinum','gym-cardio','Stair climber, bikes, a curved treadmill and a cross trainer at Alpha Fitness'],
+ ['Steam bath',83.8,18.6,'A soft-water steam cabin for after training','Platinum','gym-steam','The glass door of the steam cabin at Alpha Fitness, lit from inside']
+];
+const plan=$('#plan'),key=$('#key');
+plan.insertAdjacentHTML('beforeend',stations.map((s,i)=>`<button class="mk" type="button" data-i="${i}" style="left:${s[1]}%;top:${s[2]}%" aria-label="${s[0]}"><b>${i+1}</b></button>`).join(''));
+key.innerHTML=stations.map((s,i)=>`<li><button type="button" data-i="${i}" aria-controls="st${i}"><i>${i+1}</i>${s[0]}</button><div id="st${i}"><img src="assets/${s[5]}.webp" width="720" height="480" loading="lazy" alt="${s[6]}"><p>${s[3]}</p><p>Opens with ${s[4]==='Every plan'?'every plan':s[4]}</p></div></li>`).join('');
+/* fetch the other two photos quietly, so they are ready when picked */
+addEventListener('load',()=>setTimeout(()=>$$('#key img').forEach(e=>e.loading='eager'),1500));
+const pickStation=i=>{
+ for(const q of['.sta','.mk'])$$(q).forEach((m,j)=>m.classList.toggle('on',j===i));
+ [...key.children].forEach((l,j)=>{l.classList.toggle('on',j===i);l.firstChild.setAttribute('aria-expanded',j===i)});
+};
+for(const el of[plan,key])el.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)pickStation(+t.dataset.i)});
+pickStation(0);
+
+/* tabs */
+const tabs=$$('[role=tab]');
+const openTab=(t,focus)=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()};
+tabs.forEach((t,i)=>{
+ t.addEventListener('click',()=>openTab(t));
+ t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();openTab(tabs[(i+d+tabs.length)%tabs.length],true)}});
+});
+
+/* plan quiz */
+const qs=[
+ ['What do you want most?',[['Get stronger','str'],['Lose fat','fat'],['Train and eat right','eat'],['Coaching just for me','pt']]],
+ ['How much have you trained before?',[['Never or barely','new'],['On and off','some'],['Years of steady training','lots']]],
+ ['How many days a week can you come in?',[['2 or 3','low'],['4 or 5','mid'],['All 6','high']]]
+];
+let qi=0,qa=[],match;
+const drawQ=()=>{
+ $('#qdots').innerHTML=qs.map((_,i)=>`<i class="disc${i<=qi?' on':''}"></i>`).join('')+`<span>Question ${qi+1} of ${qs.length}</span>`;
+ $('#qq').textContent=qs[qi][0];
+ $('#qo').innerHTML=qs[qi][1].map(o=>`<button type="button" data-v="${o[1]}">${o[0]}</button>`).join('');
+};
+const finish=()=>{
+ const[g,exp,days]=qa,p={str:'Silver',fat:'Gold',eat:'Platinum',pt:COACH}[g],pt=p===COACH;
+ const l=pt?(exp==='new'?0:1):{new:0,some:1,lots:3}[exp],q=quote(p,l);
+ const why=pt?(l?'Twelve weeks gives you time for a real change.':'Four weeks is enough to learn the lifts and build a routine.')
+  :{new:'One month is enough to find your feet.',some:'Three months gives the habit time to stick.',lots:'Twelve months costs the least per month.'}[exp];
+ const rest={low:'Two or three focused days a week is plenty.',mid:'Four or five days lets you train each muscle twice a week.',high:'The gym is open six days, so keep one of them light to recover.'}[days];
+ $('#ask').hidden=true;$('#qres').hidden=false;
+ $('#qrn').textContent=p;
+ $('#qrp').textContent=(pt?COACHING[l][0]:LENGTHS[l])+', '+q.line;
+ $('#qrd').textContent=(pt?'One-to-one coaching with your own training and diet plan.':PLANS[p].has+'.')+' '+why+' '+rest;
+ match=[p,l,qs[0][1].find(o=>o[1]===g)[0]];
+ $('#qrn').focus({preventScroll:true});
+};
+$('#qo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;qa[qi]=b.dataset.v;qi++;if(qi<qs.length){drawQ();$('#qq').focus({preventScroll:true})}else finish()});
+$('#qagain').addEventListener('click',()=>{qi=0;qa=[];$('#ask').hidden=false;$('#qres').hidden=true;drawQ();$('#qq').focus({preventScroll:true})});
+$('#qbook').addEventListener('click',()=>{const[p,l,g]=match;$('#fgoal').value=g;setPlan(p,l);addNote('Plan',quote(p,l).name)});
+drawQ();
+
+/* BMI dial: 10 to 40 across a half circle */
+{
+ const C=200,R=164,pt=(v,r)=>{const a=Math.PI*(1-(v-10)/30);return[(C+r*Math.cos(a)).toFixed(1),(C-r*Math.sin(a)).toFixed(1)]};
+ const arc=(a,b,c)=>`<path d="M${pt(a,R)}A${R} ${R} 0 0 1 ${pt(b,R)}" fill="none" stroke="${c}" stroke-width="16"/>`;
+ let s=arc(10,18.3,'#2a261f')+arc(18.7,24.8,'#d9b24a')+arc(25.2,29.8,'#2a261f')+arc(30.2,40,'#2a261f');
+ for(let v=10;v<=40;v++)s+=`<path d="M${pt(v,R+14)}L${pt(v,R+(v%5?19:26))}" stroke="#928a78" stroke-width="1.5"/>`;
+ for(const v of[18.5,25,30]){const[x,y]=pt(v,R-30);s+=`<text x="${x}" y="${+y+5}" text-anchor="middle">${v}</text>`}
+ $('#gsvg').innerHTML=s+`<g id="needle"><path d="M200 196L62 200L200 204Z" fill="#f2ecdf"/></g><circle cx="200" cy="200" r="13" fill="#d9b24a"/><circle cx="200" cy="200" r="4" fill="#13110e"/>`;
+}
+const num=id=>parseFloat($(id).value);
+const bmi=()=>{
+ for(const[i,u]of[['#bh',' cm'],['#bw',' kg']]){const e=$(i);$(i+'o').textContent=e.value+u;e.style.setProperty('--v',(e.value-e.min)/(e.max-e.min)*100+'%')}
+ const h=num('#bh')/100,v=num('#bw')/(h*h);
+ $('#bv').textContent=v.toFixed(1);
+ $('#bc').textContent=v<18.5?'Below the healthy range':v<25?'Healthy range':v<30?'Above the healthy range':'Well above the healthy range';
+ $('#needle').style.transform=`rotate(${(clamp(v,10,40)-10)/30*180}deg)`;
+};
+['#bh','#bw'].forEach(i=>$(i).addEventListener('input',bmi));bmi();
+
+/* calories */
+const round=n=>(Math.round(n/10)*10).toLocaleString('en-IN');
+const cal=()=>{
+ const a=num('#ca'),h=num('#ch'),w=num('#cw'),f=+$('#cl').value,m=$('#cs').value==='m';
+ if(!(a>0&&h>0&&w>0)){['#cv','#cl1','#cl2'].forEach(i=>$(i).textContent='–');['#cb0','#cb1','#cb2'].forEach(i=>$(i).style.width=0);return}
+ const b=10*w+6.25*h-5*a+(m?5:-161),t=b*f,lo=Math.max(t-400,b),hi=t+300;
+ [['#cv','#cb0',t],['#cl1','#cb1',lo],['#cl2','#cb2',hi]].forEach(([n,l,v])=>{$(n).textContent=round(v);$(l).style.width=v/hi*100+'%'});
+};
+['#ca','#ch','#cw','#cl','#cs'].forEach(i=>$(i).addEventListener('input',cal));cal();
+
+/* price list: arrow keys move across the board */
+const board=$('#board'),lines=[...Object.keys(PLANS),COACH];
+const cell=(p,l,t,n)=>`<button type="button" class="cell${p===COACH?' wide':''}" role="radio" data-p="${p}" data-l="${l}" aria-label="${p}, ${t}, ${rupees(n)}"><small>${t}</small>${rupees(n)}</button>`;
+board.innerHTML=`<div class="cols" aria-hidden="true"><span></span>${LENGTHS.map((t,i)=>`<span>${t}${offerOn&&OFFER.off[i]?`<em>${OFFER.off[i]}% off</em>`:''}</span>`).join('')}</div>`
+ +Object.entries(PLANS).map(([p,o])=>`<div class="tier"><div class="what"><h3>${p}</h3><p>${o.has}</p></div>${o.cost.map((n,i)=>cell(p,i,LENGTHS[i],n)).join('')}</div>`).join('')
+ +`<div class="tier rec"><div class="what"><p class="rec-tag">Recommended</p><h3>${COACH}</h3><p>One to one, with your own diet plan</p></div>${COACHING.map(([t,n],i)=>cell(COACH,i,t,n)).join('')}</div>`;
+let picked;
+const setPlan=(p,l,focus)=>{
+ picked=[p,l];const q=quote(p,l);
+ $$('.cell').forEach(c=>{const on=c.dataset.p===p&&+c.dataset.l===l;c.setAttribute('aria-checked',on);c.tabIndex=on?0:-1;if(on&&focus)c.focus()});
+ $('#total').innerHTML=`<b>${q.name}</b><span>${q.line}</span>`;
+};
+board.addEventListener('click',e=>{const c=e.target.closest('.cell');if(c)setPlan(c.dataset.p,+c.dataset.l)});
+board.addEventListener('keydown',e=>{
+ const d={ArrowRight:[0,1],ArrowLeft:[0,-1],ArrowDown:[1,0],ArrowUp:[-1,0]}[e.key];if(!d)return;e.preventDefault();
+ let[p,l]=picked;const i=lines.indexOf(p),j=(i+d[0]+4)%4,wide=p===COACH;
+ if(j!==i){const to=lines[j]===COACH;if(to)l=l>>1;else if(wide)l*=2;p=lines[j]}
+ const n=p===COACH?2:4;setPlan(p,(l+d[1]+n)%n,true);
+});
+$('#choose').addEventListener('click',()=>{addNote('Plan',quote(...picked).name);$('#visit').scrollIntoView()});
+setPlan('Gold',1);
+
+/* phone booking bar, hidden where a booking button is already on screen */
+if('IntersectionObserver' in window){
+ const bar=$('#mbar'),seen=new Set();
+ const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('away',seen.size>0)});
+ ['#home','#visit','#end','footer'].forEach(q=>io.observe($(q)));
+}
+
+/* form: writes the message, WhatsApp sends it */
+$('#fday').min=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(new Date());
+$('#book').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>$(id).value.trim(),m=$('#msg'),day=v('#fday')&&new Date(v('#fday')+'T12:00');
+ m.hidden=false;
+ if(!v('#fname')){m.textContent='Please add your name';$('#fname').focus();return}
+ if(day&&day.getDay()===0){m.textContent='The gym is closed on Sundays, please pick another day';$('#fday').focus();return}
+ const text=['Hi Alpha Fitness, I would like to visit the gym.','Name: '+v('#fname'),day&&'Day: '+day.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'}),'Time: '+v('#ftime'),'Goal: '+v('#fgoal'),v('#fnote')].filter(Boolean).join('\n');
+ const url='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text);
+ window.open(url,'_blank','noopener');
+ m.innerHTML='Your message is ready in WhatsApp, press send there. If it did not open, <a class="link" target="_blank" rel="noopener">open it here</a>.';
+ m.querySelector('a').href=url;
+});
+
+/* hero: a weight plate turning slowly on a peg in a gold wall. It stops drawing when it is off screen.
+   If a device can't draw it, or stops being able to, a picture of it takes its place */
+const show3d=()=>{
+ const box=$('#home'),cv=$('#gl'),still=()=>box.classList.add('still');
+ if(!window.THREE)return still();
+ const T=THREE,r=new T.WebGLRenderer({canvas:cv,antialias:true});
+ cv.addEventListener('webglcontextlost',still);
+ r.outputEncoding=T.sRGBEncoding;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+ r.shadowMap.autoUpdate=false; /* a round plate casts the same shadow at every angle, so it is worked out only once */
+ const lin=h=>new T.Color(h).convertSRGBToLinear();
+ const sc=new T.Scene(),cam=new T.PerspectiveCamera(22,1,1,80);
+ const draw2d=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);return c};
+ const tex=c=>{const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=r.capabilities.getMaxAnisotropy();return t};
+
+ /* the room, for the reflections in the metal */
+ const env=tex(draw2d(1024,512,(g,w,h)=>{
+  g.fillStyle='#17140f';g.fillRect(0,0,w,h);g.fillStyle='#7d6527';g.fillRect(0,300,w,212);
+  g.fillStyle='#fff6e4';g.fillRect(60,60,360,40);g.fillRect(560,90,240,24);g.fillRect(860,40,90,200);
+ }));
+ env.mapping=T.EquirectangularReflectionMapping;
+ sc.environment=new T.PMREMGenerator(r).fromEquirectangular(env).texture;
+
+ /* painted plaster */
+ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ const plaster=new T.CanvasTexture(draw2d(1024,1024,(g,w)=>{
+  g.fillStyle='#808080';g.fillRect(0,0,w,w);
+  for(let i=0;i<2600;i++){const x=rnd()*w,y=rnd()*w,q=8+rnd()*70,k=rnd()>.5?255:0,c=g.createRadialGradient(x,y,0,x,y,q);c.addColorStop(0,`rgba(${k},${k},${k},.09)`);c.addColorStop(1,`rgba(${k},${k},${k},0)`);g.fillStyle=c;g.fillRect(x-q,y-q,q*2,q*2)}
+  const d=g.getImageData(0,0,w,w);for(let i=0;i<d.data.length;i+=4){const n=(rnd()-.5)*26;d.data[i]+=n;d.data[i+1]+=n;d.data[i+2]+=n}g.putImageData(d,0,0);
+ }));
+ plaster.wrapS=plaster.wrapT=T.RepeatWrapping;plaster.repeat.set(6,4);
+ const wall=new T.Mesh(new T.PlaneGeometry(60,40),new T.MeshPhongMaterial({color:lin(0xd9b24a),specular:0,shininess:0,bumpMap:plaster,bumpScale:.05}));
+ wall.receiveShadow=true;sc.add(wall);
+
+ /* plate, one unit is 10 cm */
+ const disc=new T.Group();disc.position.z=.1;sc.add(disc);
+ const rubber=new T.MeshPhysicalMaterial({color:lin(0x12100d),roughness:.5,reflectivity:.42,envMapIntensity:.7});
+ const gold=new T.MeshStandardMaterial({color:lin(0xd9b24a),metalness:1,roughness:.3});
+ const steel=new T.MeshStandardMaterial({color:lin(0xd6d3cc),metalness:1,roughness:.26});
+ const turned=(mat,...parts)=>{ /* each part gets its own points, so the edges between them stay crisp */
+  const m=new T.Mesh(new T.LatheGeometry(parts.flat().map(p=>new T.Vector2(...p)),128),mat);m.rotation.x=Math.PI/2;m.castShadow=m.receiveShadow=true;return m};
+ const round=(cx,cy,q,a,b)=>[...Array(9)].map((_,i)=>{const t=a+(b-a)*i/8;return[cx+Math.cos(t)*q,cy+Math.sin(t)*q]});
+ const H=Math.PI/2;
+ disc.add(turned(rubber,round(2.13,.12,.12,-H,0),round(2.13,.5,.12,0,H),[[2.1,.62],[1.4,.62]],round(1.4,.58,.04,H,Math.PI),[[1.36,.58],[1.3,.5]],[[1.3,.5],[.66,.5]],[[.66,.5],[.62,.6]],[[.62,.6],[.5,.6]]));
+ disc.add(turned(gold,[[.56,.5],[.56,.63]],round(.53,.63,.03,0,H),[[.52,.66],[.3,.66]],round(.3,.63,.03,H,Math.PI),[[.27,.63],[.27,.1]]));
+ /* gold lettering around the rim, with the lion where other plates print their weight.
+    The picture is kept inside this file so it also shows when the page is opened from a folder */
+ const lion=new Image();
+ const face=draw2d(2048,2048,()=>{}),ft=tex(face);
+ const letters=()=>{
+  const g=face.getContext('2d'),M=1024,U=M/2.25;g.clearRect(0,0,2048,2048);g.fillStyle='#e0b94f';g.textAlign='center';g.textBaseline='alphabetic';
+  g.font='600 expanded 208px "Anek Latin", sans-serif';
+  const q=1.62*U,word=t=>{const c=[...t],w=c.map(x=>(g.measureText(x).width+8)/q);return{c,w,sum:w.reduce((a,b)=>a+b)}};
+  const marks=[word('ALPHA FITNESS'),{sum:340/q},word('PILIBHIT')],gap=(Math.PI*2-marks.reduce((n,o)=>n+o.sum,0))/3;
+  const at=(t,f)=>{g.save();g.translate(M,M);g.rotate(t);f();g.restore()};
+  let a=-marks[0].sum/2;
+  for(const{c,w,sum}of marks){
+   if(c)c.forEach((x,i)=>{a+=w[i]/2;at(a,()=>g.fillText(x,0,-q));a+=w[i]/2});
+   else{a+=sum/2;if(lion.naturalWidth)at(a,()=>g.drawImage(lion,-170,-1.755*U-157,340,314));a+=sum/2}
+   a+=gap;
+  }
+  ft.needsUpdate=true;
+ };
+ letters();
+ lion.onload=()=>{letters();paint()};
+ const print=new T.Mesh(new T.CircleGeometry(2.25,96),new T.MeshStandardMaterial({map:ft,transparent:true,emissiveMap:ft,emissive:0xffffff,emissiveIntensity:.18,metalness:.3,roughness:.45}));
+ print.position.z=.624;print.receiveShadow=true;disc.add(print);
+
+ /* peg */
+ const peg=new T.Mesh(new T.CylinderGeometry(.235,.235,1.5,48),steel);peg.rotation.x=H;peg.position.z=.75;peg.castShadow=peg.receiveShadow=true;sc.add(peg);
+ const stop=turned(rubber,round(.27,1.44,.05,-H,0),round(.27,1.58,.05,0,H),[[.27,1.63],[0,1.63]]);sc.add(stop);
+
+ /* one lamp, up and to the left */
+ const lamp=new T.SpotLight(0xfff7ea,1.12,0,.86,1,0);lamp.position.set(-6,7.5,11);lamp.target.position.set(-2,0,0);
+ lamp.castShadow=true;lamp.shadow.mapSize.set(2048,2048);lamp.shadow.camera.near=6;lamp.shadow.camera.far=24;lamp.shadow.radius=6;lamp.shadow.bias=-.0008;sc.add(lamp,lamp.target);
+ sc.add(new T.AmbientLight(0xfff0cf,.2));
+
+ /* it always turns, slowly and clockwise. A drag moves it directly, a flick speeds it up and picks the direction.
+    To change the pace, edit SPIN: smaller is slower, .14 is about 45 seconds a round */
+ const SPIN=reduce?0:.14;
+ let a=reduce?.12:.3,v=-SPIN,way=-1,drag=false,at=0,lt=0,raf=0,last=0,cx=0,cy=0,rad=0,seen=true,late=0,ratio=Math.min(devicePixelRatio,2);
+ const paint=()=>{disc.rotation.z=a;r.render(sc,cam)};
+ const size=()=>{
+  const w=box.clientWidth,h=box.clientHeight,wide=innerWidth>760;if(!w||!h)return;
+  r.setPixelRatio(ratio);r.setSize(w,h,false);cam.aspect=w/h;
+  const d=wide?Math.min(h*.68,w*.43):w*.82;
+  cx=wide?Math.min(w-d*.6,w/2+Math.min(w,1500)*.225):w/2;cy=wide?h*.51:h-d/2-64;rad=d/2;
+  lamp.angle=wide?.86:1.12;lamp.target.position.set(-2,wide?0:4,0);
+  const D=4.5*h/(2*Math.tan(cam.fov*Math.PI/360)*d);
+  cam.position.set(-D*.2,D*.05,D*.98);cam.lookAt(0,0,.3);
+  cam.setViewOffset(w,h,w/2-cx,h/2-cy,w,h);cam.updateProjectionMatrix();r.shadowMap.needsUpdate=true;paint();
+ };
+ const tick=t=>{
+  raf=0;const dt=Math.min(.12,last?(t-last)/1000:.016);last=t;
+  if(!drag){v+=(SPIN*way-v)*(1-Math.exp(-2*dt));a+=v*dt}
+  paint();
+  /* if the device can't keep up, draw a little softer instead of slower */
+  late=dt>.03?late+1:Math.max(0,late-1);
+  if(late>45&&ratio>1){ratio=Math.max(1,ratio*.75);late=0;size()}
+  if(seen&&(SPIN||drag||Math.abs(v)>.01))go();else last=0;
+ };
+ const go=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+ const from=e=>{const b=cv.getBoundingClientRect();return[e.clientX-b.left-cx,e.clientY-b.top-cy]};
+ const over=e=>Math.hypot(...from(e))<rad*1.04;
+ cv.addEventListener('pointerdown',e=>{if(!over(e))return;drag=true;v=0;const[x,y]=from(e);at=Math.atan2(y,x);lt=e.timeStamp;cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing';$('#hint').style.opacity=0;go()});
+ cv.addEventListener('pointermove',e=>{
+  if(!drag){cv.style.cursor=over(e)?'grab':'';return}
+  const[x,y]=from(e),n=Math.atan2(y,x);let by=n-at;by-=Math.round(by/Math.PI/2)*Math.PI*2;
+  const s=Math.max(.008,(e.timeStamp-lt)/1000);a-=by;v=Math.max(-2.5,Math.min(2.5,v*.5-by/s*.5));at=n;lt=e.timeStamp;
+ });
+ const up=e=>{
+  if(!drag)return;
+  drag=false;cv.style.cursor='grab';if(reduce||e.timeStamp-lt>120)v=0;if(Math.abs(v)>.4)way=Math.sign(v);go();
+ };
+ cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+ if('IntersectionObserver' in window)new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;if(seen)go()}).observe(box);
+ if(matchMedia('(pointer: coarse)').matches)$('#hint').textContent='Swipe to spin';
+ 'ResizeObserver' in window?new ResizeObserver(size).observe(box):addEventListener('resize',size);size();
+ lion.src='data:image/webp;base64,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';
+ box.classList.add('ready');
+ if(document.fonts)document.fonts.load('600 100px "Anek Latin"').then(()=>{letters();paint()});
+ cv.addEventListener('webglcontextrestored',()=>{box.classList.remove('still');size();go()});
+ go();
+};
+try{show3d()}catch(e){console.warn('3D scene not shown:',e);$('#home').classList.add('still')}
+}
+</script>
+</body>
+</html>
