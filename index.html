@@ -456,6 +456,40 @@ footer a:hover{color:var(--text)}
  *,*::before,*::after{animation:none!important;transition:none!important}
  html{scroll-behavior:auto}
 }
+
+/* helper chat */
+.ask{position:fixed;right:24px;bottom:24px;z-index:45;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px 0 16px;border:0;border-radius:999px;background:var(--ink);color:var(--gold);box-shadow:inset 0 0 0 1px rgba(217,178,74,.55),0 10px 30px rgba(0,0,0,.5);font-weight:600;font-size:17px;cursor:pointer}
+.ask:hover{background:#2b2416}
+.ask svg{width:24px;height:24px;flex:none}
+.chat{position:fixed;right:24px;bottom:24px;z-index:55;display:flex;flex-direction:column;width:min(400px,calc(100vw - 32px));height:min(640px,calc(100svh - 48px));background:var(--mat);border-radius:16px;box-shadow:inset 0 0 0 1px var(--hair),0 24px 60px rgba(0,0,0,.6);overflow:hidden}
+.chat-top{display:flex;align-items:center;gap:12px;padding:12px 10px 12px 16px;background:var(--gold);color:var(--ink)}
+.chat-top img{width:40px;height:auto;flex:none}
+.chat-top b{display:block;font-size:19px;line-height:22px}
+.chat-top small{display:block;font-size:14px;line-height:18px;color:var(--ink2)}
+.chat-x{margin-left:auto;flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.chat-x:hover{background:rgba(20,17,10,.12)}
+.chat-x svg{width:22px;height:22px}
+.chat-log{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:10px;padding:16px}
+.msg{max-width:90%;display:grid;gap:6px;padding:10px 14px;border-radius:14px;font-size:16px;line-height:23px}
+.msg.bot{align-self:flex-start;background:var(--raised);border-bottom-left-radius:4px}
+.msg.me{align-self:flex-end;background:var(--gold);color:var(--ink);border-bottom-right-radius:4px}
+.msg a{color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.msg ul{display:grid;gap:4px}
+.msg li{position:relative;padding-left:14px}
+.msg li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 16px 12px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:40px;padding:0 14px;border:0;border-radius:999px;background:var(--raised2);color:var(--text);font-size:15px;cursor:pointer}
+.chips button:hover{background:var(--gold);color:var(--ink)}
+.chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--hair)}
+.chat-form input{flex:1;min-width:0;min-height:48px;padding:0 14px;border:0;border-radius:8px;background:var(--night);box-shadow:inset 0 0 0 1px var(--hair);font-size:16px}
+.chat-form .btn{min-height:48px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:760px){
+ .ask{right:16px;bottom:80px;width:56px;min-height:56px;padding:0;justify-content:center}
+ .ask span{display:none}
+ .chat{inset:auto 0 0 0;width:100%;height:min(88svh,680px);border-radius:16px 16px 0 0}
+}
 </style>
 <script type="application/ld+json" id="gym-data">
 {"@context":"https://schema.org","@type":"ExerciseGym","@id":"https://hira04irshad.github.io/alpha-fitness-idea-2/#gym","name":"Alpha Fitness By Harsh Tomar","alternateName":["Alpha Fitness","अल्फा फिटनेस बाय हर्ष तोमर"],"description":"Strength floor, cardio, steam bath and personal training at S Tower, Pilibhit City Center. Memberships from ₹1,500 a month.","url":"https://hira04irshad.github.io/alpha-fitness-idea-2/","image":["https://hira04irshad.github.io/alpha-fitness-idea-2/assets/share.jpg","https://hira04irshad.github.io/alpha-fitness-idea-2/assets/gym-strength.webp"],"telephone":"+91 91190 90679","email":"alphafitnesspbt@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1st floor, S Tower, Pilibhit City Center, near Reliance Smart Point","addressLocality":"Pilibhit","addressRegion":"Uttar Pradesh","postalCode":"262001","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":28.6421534,"longitude":79.818416},"hasMap":"https://maps.app.goo.gl/WJwdQtp3mwnAosBg6","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"06:00","closes":"11:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:30","closes":"22:00"}],"priceRange":"₹1,500 to ₹25,000","currenciesAccepted":"INR","makesOffer":[{"@type":"Offer","name":"Silver membership, 1 month","price":1500,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 3 months","price":4000,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 6 months","price":7500,"priceCurrency":"INR"},{"@type":"Offer","name":"Silver membership, 12 months","price":12000,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 1 month","price":2500,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 3 months","price":6500,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 6 months","price":11000,"priceCurrency":"INR"},{"@type":"Offer","name":"Gold membership, 12 months","price":18000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 1 month","price":3500,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 3 months","price":9000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 6 months","price":15000,"priceCurrency":"INR"},{"@type":"Offer","name":"Platinum membership, 12 months","price":25000,"priceCurrency":"INR"}],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true},{"@type":"LocationFeatureSpecification","name":"Steam bath","value":true},{"@type":"LocationFeatureSpecification","name":"Washrooms","value":true},{"@type":"LocationFeatureSpecification","name":"RO drinking water","value":true}],"employee":{"@type":"Person","name":"Harsh Tomar","jobTitle":"Owner and coach"},"sameAs":["https://www.instagram.com/alpha_fitness_pbt/","https://www.facebook.com/profile.php?id=61567520555210"]}
@@ -802,6 +836,13 @@ footer a:hover{color:var(--text)}
   <a href="#home">Back to top</a>
  </div>
 </footer>
+<button class="ask" id="ask-open" type="button" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01" stroke-width="2.4"/></svg><span>Ask us</span></button>
+<section class="chat" id="chat" role="dialog" aria-label="Alpha Fitness helper" hidden>
+ <div class="chat-top"><img src="assets/logo-mark.png" width="192" height="177" alt=""><div><b>Alpha Fitness helper</b><small>Fees, timings, trainers and more</small></div><button class="chat-x" id="chat-x" type="button" aria-label="Close the helper"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="chat-log" id="chat-log" aria-live="polite"></div>
+ <div class="chips" id="chat-chips"></div>
+ <form class="chat-form" id="chat-form"><label class="sr" for="chat-q">Your question</label><input id="chat-q" autocomplete="off" enterkeyhint="send" maxlength="300" placeholder="Ask about fees, timings, trainer"><button class="btn gold" type="submit">Send</button></form>
+</section>
 <a class="btn gold mbar away" id="mbar" href="#visit">Book a visit</a>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -865,7 +906,8 @@ drawStatus();setInterval(drawStatus,30000);
 
 /* programs */
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const drawPrograms=list=>{$('#bill').innerHTML=list.map(([n,d])=>`<li><a href="#visit" data-prog="${esc(n)}"><h3>${esc(n)}</h3><p>${esc(d)}</p><span>Start with this<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></li>`).join('')};
+let programList=[];
+const drawPrograms=list=>{programList=list;$('#bill').innerHTML=list.map(([n,d])=>`<li><a href="#visit" data-prog="${esc(n)}"><h3>${esc(n)}</h3><p>${esc(d)}</p><span>Start with this<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></li>`).join('')};
 drawPrograms([
  ['Strength floor','Benches, dumbbells up to 50 kg and plate-loaded machines, in every plan'],
  ['Cardio','Treadmills, stair climber, cross trainer and bikes, in Gold and Platinum'],
@@ -1109,6 +1151,137 @@ const SANITY={projectId:'y8ztmd1y',dataset:'production',apiVersion:'2025-02-19'}
    .then(r=>r.ok?r.json():Promise.reject(r.status))
    .then(j=>{if(j&&j.result)try{apply(j.result)}catch(e){console.warn('Sanity content not shown:',e)}})
    .catch(()=>{});
+}
+
+/* helper chat: answers common questions from what the page shows, which comes from Sanity when it has content.
+   No AI and nothing is sent anywhere. Questions it can't answer go to the gym on WhatsApp */
+{
+ const box=$('#chat'),log=$('#chat-log'),form=$('#chat-form'),input=$('#chat-q'),opener=$('#ask-open');
+ const textOf=s=>$$(s).map(e=>e.textContent.replace(/\s+/g,' ').trim()).filter(Boolean);
+ const day=d=>new Date(d+'T12:00').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+ const scroll=()=>{log.scrollTop=log.scrollHeight};
+
+ /* a reply is a list of parts: a string, ['list',[lines]], ['link',text,href] or ['go',text,'#section'] */
+ const say=(who,parts)=>{
+  const m=document.createElement('div');m.className='msg '+who;
+  for(const p of parts){
+   if(typeof p==='string'){const e=document.createElement('p');e.textContent=p;m.appendChild(e);continue}
+   if(p[0]==='list'){const u=document.createElement('ul');p[1].forEach(t=>{const l=document.createElement('li');l.textContent=t;u.appendChild(l)});m.appendChild(u);continue}
+   const a=document.createElement('a');a.textContent=p[1];a.href=p[2];
+   if(p[0]==='link'){a.target='_blank';a.rel='noopener'}else a.addEventListener('click',()=>close(false));
+   const e=document.createElement('p');e.appendChild(a);m.appendChild(e);
+  }
+  log.appendChild(m);scroll();
+ };
+ const wa=q=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(q?'Hi Alpha Fitness, '+q:'Hi Alpha Fitness, I have a question.');
+
+ const answers={
+  prices:q=>{
+   const names=Object.keys(PLANS),hit=names.filter(n=>q.includes(n.toLowerCase()));
+   const out=[];
+   if(hit.length===1){
+    const p=hit[0];out.push(`${p} opens: ${PLANS[p].has}.`,['list',LENGTHS.map((t,i)=>`${t}: ${quote(p,i).line}`)]);
+   }else{
+    out.push('Membership plans, by what they open:',['list',names.map(n=>`${n}, ${PLANS[n].has}: ${rupees(PLANS[n].cost[0])} for 1 month, ${rupees(PLANS[n].cost[3])} for 12 months`)]);
+    out.push(`${COACH}: ${COACHING.map(([w,n])=>rupees(n)+' for '+w).join(', ')}.`);
+   }
+   if(offerOn)out.push(textOf('#offer-line')[0]+' Ends '+day(OFFER.until)+'.');
+   const ex=textOf('#extras li');if(ex.length)out.push(['list',ex]);
+   out.push(['go','See the full price list','#membership']);
+   return out;
+  },
+  pt:()=>[`${COACH} is one to one, with your own training and diet plan.`,['list',COACHING.map((c,i)=>`${c[0]}: ${quote(COACH,i).line}`)],['go','Book a visit to start','#visit']],
+  offer:()=>offerOn
+   ?[textOf('#offer-line')[0],`It ends on ${day(OFFER.until)}.`,['go','See prices with the offer','#membership']]
+   :['There is no offer running right now. The regular prices are on the price list.',['go','See the price list','#membership']],
+  hours:()=>{const[,now]=status();const n=textOf('#h-note')[0];return[`Monday to Saturday, ${HOURS.map(span).join(' and ')}. Closed on Sundays.`,now+'.'].concat(n?[n+'.']:[])},
+  location:()=>{const m=$('[data-maps]');return[textOf('#c-addr')[0]||'Pilibhit'].concat(m?[['link','Open in Google Maps',m.href]]:[])},
+  contact:()=>{
+   const nums=textOf('#c-phones a[href^="tel:"]'),ig=$('[data-ig]');
+   const out=[nums.length?'Call: '+nums.join(' or '):'',['link','Chat on WhatsApp',wa()]];
+   if(ig)out.push(['link','Instagram',ig.href]);
+   return out.filter(Boolean);
+  },
+  trainer:()=>{
+   const f=$$('#t-facts div').map(d=>d.querySelector('dt').textContent+': '+d.querySelector('dd').textContent);
+   const team=textOf('#team-text p');
+   return[`${textOf('#t-name')[0]}, ${(textOf('#t-role')[0]||'').replace(/^./,c=>c.toLowerCase())}.`,['list',f]].concat(team.length?[team.join(' ')]:[],[['go','Meet the trainer','#trainer']]);
+  },
+  ladies:()=>{
+   const re=/ladies|women|female/i,prog=programList.filter(p=>re.test(p[0]+p[1])).map(p=>p[0]+': '+p[1]);
+   const found=prog.length?prog:textOf('#extras li, #team-text p').filter(t=>re.test(t)).slice(0,1);
+   return found.length?[found.join(' '),'For batch timings, ask the gym on WhatsApp.',['link','Ask on WhatsApp',wa('what are the timings of the ladies\' batches?')]]:null;
+  },
+  facilities:q=>{
+   const line=s=>`${s[0]}: ${s[3]}. Opens with ${s[4]==='Every plan'?'every plan':s[4]}.`;
+   const pick=[/steam/,/cardio|treadmill|bike|cycle|climber/,/dumbbell|bench|machine|strength|weights?\b/].map((r,i)=>r.test(q)?i:-1).filter(i=>i>=0&&stations[[2,1,0][i]]).map(i=>stations[[2,1,0][i]]);
+   if(pick.length)return[...pick.map(line),['go','See the training floor','#space']];
+   return[(textOf('#space .head .lead')[0]||'').split('. ')[0].replace(/\.?$/,'.'),['list',stations.map(line).concat(textOf('#pics figcaption'))],['go','See the training floor','#space']].filter(Boolean);
+  },
+  programs:()=>[['list',programList.map(([n,d])=>`${n}: ${d}`)],['go','See the programs','#programs']],
+  join:()=>['Pick a plan, then send a visit request with the form. It opens WhatsApp with your message ready. You can also walk in during opening hours.',['go','Book a visit','#visit']],
+  tools:()=>['The BMI check and the calorie tool are in the Your numbers section.',['go','Open the tools','#tools']],
+  reviews:()=>[textOf('#c-rating')[0]||'',['go','See reviews and member results','#reviews']].filter(Boolean),
+  unknown:q=>['I don\'t have details on that. The gym can tell you on WhatsApp.',['link','Ask on WhatsApp',wa(q)]],
+  greet:()=>['Hi! Ask me about fees, timings, the trainer, the offer or how to join.'],
+  thanks:()=>['You\'re welcome. See you at the gym!']
+ };
+ /* words people use, English and Hinglish. A word ending in * matches anything that starts with it */
+ const words={
+  unknown:'parking locker* shower* sauna* swim* pool zumba yoga* crossfit',
+  pt:'personal pt one-to-one 1-to-1 diet* nutrition* private',
+  ladies:'ladies lady women woman female girl* mahila',
+  offer:'offer* discount* sale deal* coupon* new-year',
+  prices:'fee* price* cost* rate* charg* kitna kitne kitni paisa paise rupee* ₹* plan* membership* monthly month* year* annual* package* silver gold platinum',
+  hours:'time* timing* hour* open* close* closed khul* band kab sunday* morning* evening* subah sham shaam holiday* festival*',
+  location:'where address* location* located kaha kahan map* direction* route near*',
+  contact:'phone* call* number* contact* whatsapp* insta* instagram facebook email* mail baat',
+  trainer:'trainer* coach* harsh owner* certif* issa team staff sir',
+  facilities:'cardio treadmill* machine* equipment* ac air-conditioned washroom* toilet* water dumbbell* bike* cycle* facilit* steam floor',
+  programs:'program* programme* training class* online course* workout* weight fat strength muscle* bodybuilding',
+  join:'join* book* visit* trial* register* registration admission* enrol* start* signup sign-up walk-in',
+  tools:'bmi calorie* weight-check',
+  reviews:'review* rating* google result* transformation* before after'
+ };
+ const order=Object.keys(words);
+ const match=q=>{
+  const t=q.toLowerCase().replace(/one to one|1 to 1/g,'one-to-one').replace(/new year/g,'new-year').replace(/sign up/g,'sign-up').replace(/walk in/g,'walk-in').replace(/weight check/g,'weight-check');
+  const toks=t.split(/[^a-z0-9₹-]+/).filter(Boolean);
+  const score=order.map(k=>[k,words[k].split(' ').filter(w=>w.endsWith('*')?toks.some(x=>x.startsWith(w.slice(0,-1))):toks.includes(w)).length]).filter(x=>x[1]>0);
+  score.sort((a,b)=>b[1]-a[1]||order.indexOf(a[0])-order.indexOf(b[0]));
+  if(!score.length){
+   if(/^(hi+|hello|hey|namaste|salaam|good (morning|evening))\b/.test(t))return['greet'];
+   if(/\b(thanks?|thank you|thx|shukriya|dhanyavad|ok|okay)\b/.test(t))return['thanks'];
+   return[];
+  }
+  if(score[0][0]==='unknown')return['unknown'];
+  let ks=score.map(x=>x[0]);
+  if(ks.includes('pt'))ks=ks.filter(k=>k!=='prices'&&k!=='programs');
+  return ks.slice(0,2);
+ };
+ const reply=q=>{
+  const ks=match(q);let any=false;
+  for(const k of ks){const a=answers[k](q.toLowerCase());if(a){say('bot',a);any=true}}
+  if(!any)say('bot',['Sorry, I don\'t know that one yet. The gym can answer on WhatsApp.',['link','Ask on WhatsApp',wa(q)]]);
+ };
+ const ask=(q,label)=>{q=q.trim().slice(0,300);if(!q)return;say('me',[label||q]);setTimeout(()=>reply(q),reduce?0:250)};
+
+ /* quick questions */
+ const chips=[['Fees and plans','fees'],['Timings','timings'],['The offer','offer'],['Programs','programs'],['Where is it','address'],['The trainer','trainer'],["Ladies' batches",'ladies'],['Personal training','personal training'],['How to join','join']];
+ const drawChips=()=>{$('#chat-chips').innerHTML=chips.filter(c=>c[1]!=='offer'||offerOn).map(([t,q])=>`<button type="button" data-q="${esc(q)}">${esc(t)}</button>`).join('')};
+ $('#chat-chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(b.dataset.q,b.textContent)});
+ form.addEventListener('submit',e=>{e.preventDefault();ask(input.value);input.value=''});
+
+ let started=false;
+ const open=()=>{
+  drawChips();box.hidden=false;opener.setAttribute('aria-expanded','true');opener.hidden=true;
+  if(!started){started=true;say('bot',['Hi, I\'m the Alpha Fitness helper. I answer from the gym\'s own details on this page. Tap a question or type your own.'])}
+  (matchMedia('(pointer: coarse)').matches?$('#chat-x'):input).focus();
+ };
+ const close=(back=true)=>{box.hidden=true;opener.hidden=false;opener.setAttribute('aria-expanded','false');if(back)opener.focus()};
+ opener.addEventListener('click',open);
+ $('#chat-x').addEventListener('click',()=>close());
+ box.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();close()}});
 }
 
 /* phone booking bar, hidden where a booking button is already on screen */
