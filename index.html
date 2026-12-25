@@ -1331,7 +1331,7 @@ const SANITY={projectId:'y8ztmd1y',dataset:'production',apiVersion:'2025-02-19'}
  let started=false;
  const open=()=>{
   drawChips();box.hidden=false;opener.setAttribute('aria-expanded','true');opener.hidden=true;
-  if(!started){started=true;botSay(['Hi, I\'m the Alpha Fitness helper. I answer from the gym\'s own details on this page. Tap a question or type your own.'],700)}
+  if(!started){started=true;botSay(['Hi! Welcome to Alpha Fitness. Ask me about fees, timings, trainers or anything about the gym.'],700)}
   (matchMedia('(pointer: coarse)').matches?$('#chat-x'):input).focus();
  };
  const close=(back=true)=>{box.hidden=true;opener.hidden=false;opener.setAttribute('aria-expanded','false');if(back)opener.focus()};
