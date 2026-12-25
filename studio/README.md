@@ -16,6 +16,16 @@ npx sanity deploy
 
 The Studio lives at https://alpha-fitness.sanity.studio. Deploying from here replaces the Studio that was deployed from idea one.
 
+## Fill the Studio with what the site shows today
+
+Run this once, after `npx sanity login`:
+
+```
+npx sanity exec scripts/seed-content.js --with-user-token
+```
+
+It copies the text, prices, offer, hours, trainer and team, photos, reviews, member results and contact details into Sanity, already published, so the site looks the same as before. Running it again changes nothing: a section that already has content is skipped.
+
 ## Edit locally
 
 ```

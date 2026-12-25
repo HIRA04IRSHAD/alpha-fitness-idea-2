@@ -1048,7 +1048,7 @@ const SANITY={projectId:'y8ztmd1y',dataset:'production',apiVersion:'2025-02-19'}
   }
   if(redraw){const was=picked;drawBoard();PLANS[was[0]]||was[0]===COACH?setPlan(was[0],was[1]):firstPick();seo()}
   const ex=(ps.extras||[]).filter(Boolean);
-  if(ex.length)$('#extras').innerHTML=ex.map(x=>`<li>${esc(x)}</li>`).join('');
+  if(ex.length)$('#extras').innerHTML=ex.map(x=>`<li>${esc(x)}</li>`).join('\n');
 
   /* opening hours */
   const h=d.hours||{},ok=t=>/^([01]?\d|2[0-3]):[0-5]\d$/.test(t||'');
@@ -1062,23 +1062,23 @@ const SANITY={projectId:'y8ztmd1y',dataset:'production',apiVersion:'2025-02-19'}
   const tr=d.trainer||{};
   txt('t-name',tr.name);txt('t-role',tr.role);txt('t-say',tr.highlight);
   const facts=(tr.facts||[]).filter(f=>f&&f.label&&f.value);
-  if(facts.length)$('#t-facts').innerHTML=facts.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('');
+  if(facts.length)$('#t-facts').innerHTML=facts.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('\n');
   swapImg($('#t-fig'),tr.photo,tr.photoAlt||tr.name,tr.photoCaption);
   const team=(tr.team||[]).filter(Boolean);
-  if(team.length)$('#team-text').innerHTML='<h3>The team</h3>'+team.map(x=>`<p>${esc(x)}</p>`).join('');
+  if(team.length)$('#team-text').innerHTML='<h3>The team</h3>\n'+team.map(x=>`<p>${esc(x)}</p>`).join('\n');
   swapImg($('#team-fig'),tr.teamPhoto,tr.teamPhotoAlt);
 
   /* gym photos */
   const g=(d.gallery||[]).filter(x=>pic(x&&x.url));
-  if(g.length)$('#pics').innerHTML=g.map(x=>`<figure><img src="${esc(pic(x.url))}?w=1080&auto=format" loading="lazy" alt="${esc(x.alt||x.caption||'Alpha Fitness')}">${x.caption?`<figcaption>${esc(x.caption)}</figcaption>`:''}</figure>`).join('');
+  if(g.length)$('#pics').innerHTML=g.map(x=>`<figure><img src="${esc(pic(x.url))}?w=1080&auto=format" loading="lazy" alt="${esc(x.alt||x.caption||'Alpha Fitness')}">${x.caption?`<figcaption>${esc(x.caption)}</figcaption>`:''}</figure>`).join('\n');
 
   /* reviews and results */
   const rv=(d.reviews||[]).filter(x=>x&&x.name&&x.summary);
-  if(rv.length)$('#voices').innerHTML=rv.map(x=>`<li><b>${esc(x.name)}</b>${esc(x.summary)}</li>`).join('');
+  if(rv.length)$('#voices').innerHTML=rv.map(x=>`<li><b>${esc(x.name)}</b>${esc(x.summary)}</li>`).join('\n');
   const rs=(d.results||[]).filter(x=>x&&x.title&&pic(x.before)&&pic(x.after));
   if(rs.length)$('#results').innerHTML=rs.map(x=>`<figure class="result"><div class="pair">`
-   +[['Before',x.before,x.beforeKg],['After',x.after,x.afterKg]].map(([t,u,kg])=>`<div><img src="${esc(pic(u))}?w=600&auto=format" loading="lazy" alt="${t==='Before'?'A member before training':'The same member after training'}">${kg?`<span class="tag"><small>${t}</small>${esc(kg)}</span>`:''}</div>`).join('')
-   +`</div><figcaption><h3>${esc(x.title)}</h3>${esc(x.text||'')}${web(x.postUrl)?` <a class="link" href="${esc(web(x.postUrl))}" target="_blank" rel="noopener">See the post</a>`:''}</figcaption></figure>`).join('');
+   +[['Before',x.before,x.beforeKg],['After',x.after,x.afterKg]].map(([t,u,kg])=>`<div><img src="${esc(pic(u))}?w=600&auto=format" loading="lazy" alt="${t==='Before'?'A member before training':'The same member after training'}">${kg?`<span class="tag"><small>${t}</small>${esc(kg)}</span>`:''}</div>`).join('\n')
+   +`</div>\n<figcaption><h3>${esc(x.title)}</h3>${esc(x.text||'')}${web(x.postUrl)?` <a class="link" href="${esc(web(x.postUrl))}" target="_blank" rel="noopener">See the post</a>`:''}</figcaption></figure>`).join('\n');
 
   /* contact */
   const c=d.contact||{};
