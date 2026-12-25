@@ -84,6 +84,12 @@ export const singletons = {
 }
 
 export const lists = {
+  // Starter questions for the Ask us helper, from facts already on the site
+  faq: [
+    {question: 'Can I freeze my plan?', keywords: ['freeze', 'pause', 'break', 'hold', 'rok*', 'band karna'], answer: 'Yes, you can freeze your plan when you need a break.', quick: true},
+    {question: 'Is there a discount for couples?', keywords: ['couple*', 'husband', 'wife', 'partner', 'pati', 'patni', 'together'], answer: 'Yes, couples who join together get 10% off.', quick: false},
+    {question: 'Do you offer online training?', keywords: ['online', 'home', 'ghar', 'remote', 'video'], answer: "Yes, Alpha Fitness also coaches online when you can't come in.", quick: false},
+  ],
   program: [
     {title: 'Strength floor', description: 'Benches, dumbbells up to 50 kg and plate-loaded machines, in every plan'},
     {title: 'Cardio', description: 'Treadmills, stair climber, cross trainer and bikes, in Gold and Platinum'},

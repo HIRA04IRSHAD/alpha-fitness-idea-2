@@ -16,4 +16,5 @@ export const structure = (S) =>
       S.documentTypeListItem('review').title('Google reviews'),
       S.documentTypeListItem('result').title('Member results'),
       single(S, 'contact', 'Contact'),
+      S.documentTypeListItem('faq').title('FAQ for the helper'),
     ])

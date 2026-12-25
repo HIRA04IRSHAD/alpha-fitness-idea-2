@@ -26,6 +26,12 @@ npx sanity exec scripts/seed-content.js --with-user-token
 
 It copies the text, prices, offer, hours, trainer and team, photos, reviews, member results and contact details into Sanity, already published, so the site looks the same as before. Running it again changes nothing: a section that already has content is skipped.
 
+## FAQ for the Ask us helper
+
+The helper on the website already answers fees, timings, the offer, programs, the trainer, location and joining from the content above. Under "FAQ for the helper" you can add anything else, like parking or lockers: a question, the words people might type (English or Hinglish), and the answer. Tick "Show as a quick question button" to put it among the helper's buttons (up to 3). Questions neither part can answer go to the gym's WhatsApp.
+
+Running the copy script above again adds three starter questions from facts already on the site (freezing a plan, the couples discount, online training) and leaves everything else as it is.
+
 ## Edit locally
 
 ```

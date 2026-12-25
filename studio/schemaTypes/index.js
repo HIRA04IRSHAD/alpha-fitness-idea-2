@@ -7,5 +7,6 @@ import galleryPhoto from './galleryPhoto.js'
 import review from './review.js'
 import result from './result.js'
 import contact from './contact.js'
+import faq from './faq.js'
 
-export const schemaTypes = [siteSettings, program, prices, hours, trainer, galleryPhoto, review, result, contact]
+export const schemaTypes = [siteSettings, program, prices, hours, trainer, galleryPhoto, review, result, contact, faq]
